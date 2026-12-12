@@ -1,0 +1,945 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>APAC Economic Watch (ex-China) — December 12, 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --ink:#0f172a;--ink-2:#334155;--ink-3:#64748b;--ink-4:#94a3b8;
+  --surface:#fff;--surface-1:#f8fafc;--border:#e2e8f0;
+  --radius:8px;--radius-lg:12px;
+}
+body{font-family:'Inter',-apple-system,sans-serif;background:#f0f2f5;
+      color:var(--ink);line-height:1.6;padding:32px 16px 64px}
+.wrapper{max-width:960px;margin:0 auto}
+
+/* MASTHEAD */
+.masthead{background:var(--ink);border-radius:var(--radius-lg) var(--radius-lg) 0 0;padding:28px 36px 24px}
+.masthead-eyebrow{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.12em;
+                   text-transform:uppercase;color:#64748b;margin-bottom:8px}
+.masthead-title{font-size:22px;font-weight:600;letter-spacing:-.02em;color:#fff;margin-bottom:4px}
+.masthead-subtitle{font-size:13px;color:#475569;margin-bottom:12px}
+.masthead-meta{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.meta-item{font-size:13px;color:#94a3b8;display:flex;align-items:center;gap:6px}
+.meta-item strong{color:#e2e8f0;font-weight:500}
+.masthead-counters{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;
+                    padding-top:16px;border-top:1px solid #1e293b}
+.counter-pill{font-size:11px;font-weight:500;padding:3px 10px;border-radius:20px;letter-spacing:.02em}
+
+/* CARD BODY */
+.card-body{background:var(--surface);border:1px solid var(--border);border-top:none;
+            border-radius:0 0 var(--radius-lg) var(--radius-lg);padding:36px}
+.section-header{display:flex;align-items:center;gap:10px;margin-bottom:20px;
+                 padding-bottom:12px;border-bottom:1px solid var(--border)}
+.section-header h2{font-size:13px;font-weight:600;text-transform:uppercase;
+                    letter-spacing:.08em;color:var(--ink-3)}
+.section-divider{margin:36px 0;border:none;border-top:1px solid var(--border)}
+
+/* EXEC SUMMARY */
+.exec-panel{background:var(--ink);border-radius:var(--radius-lg);padding:24px 28px;
+             margin-bottom:24px;color:#e2e8f0;font-size:15px;line-height:1.75}
+.exec-panel-label{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;
+                   text-transform:uppercase;color:#475569;margin-bottom:10px}
+.exec-panel p{margin:0}
+
+/* OUTLOOK PANELS */
+.outlook-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:24px}
+.outlook-card{border-radius:var(--radius);padding:16px 18px;border:1px solid}
+.outlook-card.margins{background:#f0fdf4;border-color:#bbf7d0}
+.outlook-card.demand{background:#eff6ff;border-color:#bfdbfe}
+.outlook-label{font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;
+                margin-bottom:8px}
+.outlook-card.margins .outlook-label{color:#166534}
+.outlook-card.demand .outlook-label{color:#1e40af}
+.outlook-text{font-size:13px;line-height:1.6}
+.outlook-card.margins .outlook-text{color:#14532d}
+.outlook-card.demand .outlook-text{color:#1e3a8a}
+.outlook-text p{margin:0}
+
+/* SIGNAL CARDS */
+.signal-card{border:1px solid var(--border);border-radius:var(--radius-lg);
+              margin-bottom:16px;overflow:hidden;transition:box-shadow .15s}
+.signal-card:hover{box-shadow:0 4px 12px rgba(0,0,0,.06)}
+.signal-card-header{padding:14px 20px;background:var(--surface-1);
+                     display:flex;align-items:flex-start;gap:10px;flex-wrap:wrap}
+.signal-badge{font-size:11px;font-weight:600;padding:3px 9px;border-radius:20px;
+               white-space:nowrap;letter-spacing:.03em;margin-top:2px;flex-shrink:0}
+.indicator-tag{font-size:11px;font-weight:500;color:var(--ink-3);
+                background:#f1f5f9;padding:3px 8px;border-radius:6px;
+                white-space:nowrap;margin-top:2px;flex-shrink:0}
+.country-tag{font-size:11px;font-weight:600;color:#1e40af;
+             background:#eff6ff;padding:3px 8px;border-radius:6px;
+             white-space:nowrap;margin-top:2px;flex-shrink:0}
+.signal-headline{font-size:15px;font-weight:600;color:var(--ink);line-height:1.4;flex:1}
+.signal-headline p{margin:0}
+.signal-body{padding:20px;display:grid;gap:14px}
+.signal-section-label{font-size:10px;font-weight:600;text-transform:uppercase;
+                        letter-spacing:.1em;color:var(--ink-4);margin-bottom:4px}
+.signal-section-text{font-size:14px;color:var(--ink-2);line-height:1.65}
+.signal-section-text p{margin:0}
+.signal-action .signal-section-text{color:var(--ink);font-weight:500}
+.signal-source{padding-top:10px;border-top:1px dashed var(--border);font-size:12px;
+                color:var(--ink-4);display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+.source-label{font-weight:600;text-transform:uppercase;letter-spacing:.06em;
+               font-size:10px;color:var(--ink-4);margin-right:4px}
+.signal-source a{color:#2563eb;text-decoration:none;font-weight:500}
+.signal-source a:hover{text-decoration:underline}
+.source-name{color:var(--ink-4)}
+
+/* WATCH / RISK / OPP */
+.watch-panel{background:#fffbeb;border:1px solid #fde68a;border-radius:var(--radius-lg);
+              padding:18px 22px;margin-bottom:12px}
+.watch-panel-label{font-size:11px;font-weight:600;text-transform:uppercase;
+                    letter-spacing:.08em;color:#92400e;margin-bottom:10px}
+.watch-panel ol{padding-left:20px;display:grid;gap:6px}
+.watch-panel li{font-size:14px;color:#78350f;line-height:1.5}
+.watch-panel li p{margin:0}
+.risk-panel{background:#fef2f2;border:1px solid #fecaca;border-radius:var(--radius-lg);
+             padding:16px 22px;margin-bottom:12px}
+.risk-panel-label{font-size:11px;font-weight:600;text-transform:uppercase;
+                   letter-spacing:.08em;color:#991b1b;margin-bottom:6px}
+.risk-panel-text{font-size:14px;color:#7f1d1d;font-weight:500;line-height:1.6}
+.risk-panel-text p{margin:0}
+.opp-panel{background:#f0fdf4;border:1px solid #bbf7d0;border-radius:var(--radius-lg);
+            padding:16px 22px}
+.opp-panel-label{font-size:11px;font-weight:600;text-transform:uppercase;
+                  letter-spacing:.08em;color:#166534;margin-bottom:6px}
+.opp-panel-text{font-size:14px;color:#14532d;font-weight:500;line-height:1.6}
+.opp-panel-text p{margin:0}
+
+/* SOURCES */
+.sources-panel{background:var(--surface-1);border:1px solid var(--border);
+                border-radius:var(--radius);padding:14px 18px;margin-top:32px}
+.sources-panel-label{font-size:10px;font-weight:600;text-transform:uppercase;
+                       letter-spacing:.1em;color:var(--ink-4);margin-bottom:8px}
+.sources-panel ul{list-style:none;display:flex;flex-wrap:wrap;gap:4px 0;
+                   column-gap:24px;columns:2}
+.sources-panel li{font-size:12px;color:var(--ink-3);break-inside:avoid}
+.sources-panel li::before{content:"·";margin-right:6px;color:var(--ink-4)}
+
+/* FOOTER */
+.page-footer{text-align:center;font-size:11px;color:var(--ink-4);margin-top:24px;
+              font-family:'IBM Plex Mono',monospace;letter-spacing:.04em}
+
+@media(max-width:640px){
+  body{padding:12px 8px 48px}
+  .masthead,.card-body{padding:20px 16px}
+  .outlook-grid{grid-template-columns:1fr}
+  .sources-panel ul{columns:1}
+}
+</style>
+</head>
+<body>
+<div class="wrapper">
+
+<div class="masthead">
+  <div class="masthead-eyebrow">TLD Group · Alvest · CFO APAC Intelligence</div>
+  <div class="masthead-title">APAC Economic Watch (ex-Mainland China)</div>
+  <div class="masthead-subtitle">Manufacturing PMI · FDI &amp; supply chain · FX &amp; financing · Trade &amp; reform · Compliance</div>
+  <div class="masthead-meta">
+    <div class="meta-item"><span>Date</span><strong>December 12, 2026</strong></div>
+    <div class="meta-item"><span>Generated</span><strong>21:06</strong></div>
+    <div class="meta-item"><span>Articles analyzed</span><strong>27</strong></div>
+    <div class="meta-item"><span>Signals</span><strong>27</strong></div>
+  </div>
+  <div class="masthead-counters"><span class="counter-pill" style="background:#fef2f2;color:#991b1b;border:1px solid #fecaca;">6 Critical</span><span class="counter-pill" style="background:#fffbeb;color:#92400e;border:1px solid #fde68a;">6 Important</span><span class="counter-pill" style="background:#f0f9ff;color:#0c4a6e;border:1px solid #bae6fd;">11 Watch</span><span class="counter-pill" style="background:#f9fafb;color:#374151;border:1px solid #e5e7eb;">4 Info</span></div>
+</div>
+
+<div class="card-body">
+
+  
+
+  <div class="exec-panel"><div class="exec-panel-label">Executive summary</div>The APAC ex-China region shows a bifurcated picture with strong manufacturing expansion in Japan (53.6), Indonesia (54.8), and the Philippines (54.9) offset by fading momentum in South Korea and a sharp 26.5% FDI decline in the Philippines. FX stress is concentrated in Taiwan, where the TWD has fallen 4.55% versus the USD in 2026 amid record US$8.278 billion November outflows, while Australia's RBA has tightened 125bps to 4.85% and New Zealand lifted its OCR to 3.00%. Thailand attracted a 37% YoY surge in investment applications to US$43.6 billion, and Indonesia drew US$14.13 billion in foreign capital inflows, supporting regional stability. Net impact on TLD APAC is mixed: strong industrial demand in Japan, Indonesia, and the Philippines supports lease pipelines, but elevated Australian and New Zealand rates and Taiwan FX volatility raise financing and translation risk. Priority actions are Taiwan FX hedging escalation within 48 hours, Philippine credit stress-testing, and re-pricing Australian lease assumptions.</div>
+
+  <div class="outlook-grid">
+    <div class="outlook-card margins">
+      <div class="outlook-label">🌏 Regional competitiveness outlook (30-90 days)</div>
+      <div class="outlook-text">Regional manufacturing competitiveness is improving in Indonesia, Japan, and the Philippines on strong PMI readings, while South Korea and Malaysia show softer or early-recovery momentum. Yuan weakness and TWD depreciation improve export competitiveness in those markets but raise cost-base and translation pressure for TLD's EUR-reported entities. Overall the region's cost base is stable to slightly rising over the next 30-90 days.</div>
+    </div>
+    <div class="outlook-card demand">
+      <div class="outlook-label">🏦 Financing / credit outlook (90-180 days)</div>
+      <div class="outlook-text">Australian and New Zealand financing costs remain elevated following 125bps and 25bps of tightening respectively, pressuring customer lease affordability in Oceania. Indonesian and Thai capital inflows and strong reserves support stable financing conditions in Southeast Asia, while Taiwan's record outflows and 292% foreign liability-to-reserve ratio raise country risk premium. Regional credit conditions are expected to remain bifurcated over the next 90-180 days.</div>
+    </div>
+  </div>
+
+  <div class="section-header"><h2>Signals</h2></div>
+  
+<div class="signal-card impact-critical">
+  <div class="signal-card-header" style="border-left:4px solid #dc2626;">
+    <span class="signal-badge"
+          style="background:#fef2f2;color:#991b1b;border:1px solid #fecaca;">
+      Critical
+    </span>
+    <span class="indicator-tag">📊 PMI</span>
+    <span class="country-tag">Japan</span>
+    <h3 class="signal-headline">ALERT: Japan Manufacturing PMI 53.6, above 52 threshold for third month</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">The S&amp;P Global Japan Manufacturing PMI rose to 53.6 in November 2026 from 53.3 in October, beating the preliminary 53.7 estimate and marking a sustained expansion above the 52 critical threshold. Output and new orders accelerated on strong semiconductor and AI-component demand, with new export orders rising at their third-fastest pace.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Supply chain impact</div>
+      <div class="signal-section-text">Strong Japanese industrial momentum supports supplier reliability and capex appetite among Japanese GSE component makers and customers, reducing sourcing lead-time risk for TLD's Japan-linked supply chain. Rising semiconductor/AI demand may tighten competition for precision components and skilled labour.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Financing / FX impact</div>
+      <div class="signal-section-text">Robust activity supports JPY stability and Japanese customer credit quality, easing financing risk on JPY-denominated leases; however, a stronger JPY would raise the EUR-translated cost base of TLD's Japan entity.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Confirm Q1 2027 Japan sales pipeline and lease-renewal assumptions with the Tokyo team this week; lock in any JPY receivables hedging while activity is strong.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://tradingeconomics.com/japan/manufacturing-pmi/news/605700" target="_blank" rel="noopener">Japan Manufacturing Growth Picks Up in November</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<div class="signal-card impact-watch">
+  <div class="signal-card-header" style="border-left:4px solid #0369a1;">
+    <span class="signal-badge"
+          style="background:#f0f9ff;color:#0c4a6e;border:1px solid #bae6fd;">
+      Watch
+    </span>
+    <span class="indicator-tag">📊 PMI</span>
+    <span class="country-tag">South Korea</span>
+    <h3 class="signal-headline">South Korea PMI expansion weakest of 2026 but extends to seventh month</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">S&amp;P Global data show South Korea's manufacturing PMI expansion continued for a seventh successive month but at the weakest rate recorded in 2026, signalling fading momentum in the export-led industrial cycle. Petrochemical June exports rose 19% with overall shipments surging 71%, indicating export strength concentrated in specific sectors.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Supply chain impact</div>
+      <div class="signal-section-text">Slowing but still-expanding Korean manufacturing suggests stable but softening demand for Korean-sourced components and customer capex; monitor for a slide toward the 50 line that would signal contraction risk.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Financing / FX impact</div>
+      <div class="signal-section-text">Weaker momentum may pressure the KRW and Korean customer credit conditions; TLD's Korea entity should watch translation exposure on EUR-reported results.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Track the December Korea PMI print for a break below 50; no immediate action but flag to Seoul finance lead for weekly monitoring.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://www.icis.com/explore/resources/news/2026/07/01/11221231/s-korea-petrochemical-june-exports-rise-19-overall-shipments-surge-71" target="_blank" rel="noopener">S Korea petrochemical June exports rise 19%; overall shipments surge 71% | ICIS</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<div class="signal-card impact-watch">
+  <div class="signal-card-header" style="border-left:4px solid #0369a1;">
+    <span class="signal-badge"
+          style="background:#f0f9ff;color:#0c4a6e;border:1px solid #bae6fd;">
+      Watch
+    </span>
+    <span class="indicator-tag">🏦 MONETARY</span>
+    <span class="country-tag">South Korea</span>
+    <h3 class="signal-headline">Bank of Korea to hold rates at 2.50% through 2026 amid FX volatility</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">A Reuters poll forecasts the Bank of Korea will keep its key rate unchanged at 2.50% through 2026, as policymakers balance a volatile won and an overheating housing market. The won has been under pressure, constraining monetary easing options.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Supply chain impact</div>
+      <div class="signal-section-text">No direct supply chain impact.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Financing / FX impact</div>
+      <div class="signal-section-text">A steady 2.50% policy rate keeps Korean customer financing costs stable, supporting GSE lease affordability; won volatility remains the key translation risk for TLD's Korea entity results reported in EUR.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Maintain current KRW hedging policy; review FX exposure on Korean lease book at month-end close.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://www.channelnewsasia.com/business/bank-korea-keep-interest-rates-steady-250-through-2026-reuters-poll-5948321" target="_blank" rel="noopener">Bank of Korea to keep interest rates steady at 2.50% through 2026: Reuters poll - CNA</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<div class="signal-card impact-important">
+  <div class="signal-card-header" style="border-left:4px solid #d97706;">
+    <span class="signal-badge"
+          style="background:#fffbeb;color:#92400e;border:1px solid #fde68a;">
+      Important
+    </span>
+    <span class="indicator-tag">📈 GDP</span>
+    <span class="country-tag">India</span>
+    <h3 class="signal-headline">RBI raises FY27 GDP forecast to 7.5% from 7.1% on strong demand</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">The Reserve Bank of India lifted its FY2026-27 growth forecast to 7.5% from 7.1% after a 7.9% expansion in the prior quarter, citing strong consumption and investment. The upgrade signals robust domestic demand momentum in a key South Asia market.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Supply chain impact</div>
+      <div class="signal-section-text">Strong Indian growth supports China+1 manufacturing relocation into India, expanding the potential customer base and supplier options for TLD's regional footprint.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Financing / FX impact</div>
+      <div class="signal-section-text">Robust growth supports INR stability and Indian customer credit quality, improving financing conditions for GSE leases and purchases in India.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Ask the India commercial lead to refresh the 2027 demand and lease-financing pipeline against the upgraded 7.5% growth outlook within two weeks.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://economictimes.indiatimes.com/topic/india-manufacturing-pmi/amp" target="_blank" rel="noopener">india manufacturing pmi: Latest News &amp; Videos, Photos about india manufacturing pmi | The Economic Times - Page 1</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<div class="signal-card impact-critical">
+  <div class="signal-card-header" style="border-left:4px solid #dc2626;">
+    <span class="signal-badge"
+          style="background:#fef2f2;color:#991b1b;border:1px solid #fecaca;">
+      Critical
+    </span>
+    <span class="indicator-tag">📊 PMI</span>
+    <span class="country-tag">Indonesia</span>
+    <h3 class="signal-headline">ALERT: Indonesia PMI 54.8, strongest expansion since October 2021</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">Indonesia's S&amp;P Global Manufacturing PMI rose to 54.8 in November 2026 from 54.0 in October, the strongest factory expansion since October 2021 and well above the 52 critical threshold. New orders grew for a fourth straight month at the fastest pace in five years, with export demand also rising.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Supply chain impact</div>
+      <div class="signal-section-text">Surging Indonesian manufacturing supports China+1 diversification into Indonesia, expanding supplier and customer opportunities for TLD and validating regional footprint expansion.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Financing / FX impact</div>
+      <div class="signal-section-text">Strong activity and the accompanying US$14.13 billion foreign capital inflow support IDR stability, lowering FX translation risk and improving Indonesian customer financing capacity.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Prioritise Indonesia in the Q1 2027 commercial plan; brief CFO APAC this week on scaling Indonesian lease and sales capacity.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="http://tradingeconomics.com/indonesia/manufacturing-pmi" target="_blank" rel="noopener">Indonesia Manufacturing PMI</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<div class="signal-card impact-important">
+  <div class="signal-card-header" style="border-left:4px solid #d97706;">
+    <span class="signal-badge"
+          style="background:#fffbeb;color:#92400e;border:1px solid #fde68a;">
+      Important
+    </span>
+    <span class="indicator-tag">🌍 FDI</span>
+    <span class="country-tag">Indonesia</span>
+    <h3 class="signal-headline">Indonesia reports US$14.13 billion foreign capital inflows into domestic markets</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">Bank Indonesia reported foreign capital inflows of US$14.13 billion into domestic financial markets, with the BI Rate held at 5.75% and the Deposit Facility raised to 5.00%. The inflows signal restored foreign investor confidence despite global volatility.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Supply chain impact</div>
+      <div class="signal-section-text">Capital inflows support Indonesian industrial investment and capex appetite, a positive backdrop for TLD's Indonesian customer base.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Financing / FX impact</div>
+      <div class="signal-section-text">Inflows support IDR and lower country risk premium, reducing intercompany funding costs and FX translation risk for TLD's Indonesia entity.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Review Indonesia intercompany funding terms and IDR hedging at the next treasury meeting; consider locking in favourable IDR rates.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://www.indonesianow.co/business-and-investment/8790415/bank-indonesia-reports-us-14-13-billion-in-foreign-capital-inflows-into-indonesia" target="_blank" rel="noopener">Bank Indonesia Reports US$14.13 Billion in Foreign Capital Inflows into Indonesia</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<div class="signal-card impact-watch">
+  <div class="signal-card-header" style="border-left:4px solid #0369a1;">
+    <span class="signal-badge"
+          style="background:#f0f9ff;color:#0c4a6e;border:1px solid #bae6fd;">
+      Watch
+    </span>
+    <span class="indicator-tag">💱 FX</span>
+    <span class="country-tag">Thailand</span>
+    <h3 class="signal-headline">Baht dips on Fed hike; BOT sees limited outflow risk with US$300bn reserves</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">The baht weakened after a US Federal Reserve rate hike, but the Bank of Thailand sees limited outflow risk given net international reserves above US$300 billion, equal to 2.8 times short-term foreign debt, and net capital inflows of about 50 billion baht into stocks and bonds since the start of 2026. Reserve adequacy provides a strong buffer.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Supply chain impact</div>
+      <div class="signal-section-text">No direct supply chain impact.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Financing / FX impact</div>
+      <div class="signal-section-text">A weaker baht improves Thai export competitiveness but raises the EUR-translated cost base for TLD's Thailand entity and increases THB translation risk; strong reserves limit disorderly depreciation risk.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Monitor THB versus EUR weekly; review Thailand entity FX hedging if depreciation exceeds 3% in 30 days.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://www.facebook.com/ThaiEnquirer/posts/bot-sees-limited-outflow-risk-after-baht-dips-on-fed-rate-hike-the-bank-of-thail/1611464847658097" target="_blank" rel="noopener">Thai Enquirer on Facebook: "BOT Sees Limited Outflow Risk After Baht Dips on Fed Rate Hike The Bank of Thailand said the US Fede…"</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<div class="signal-card impact-important">
+  <div class="signal-card-header" style="border-left:4px solid #d97706;">
+    <span class="signal-badge"
+          style="background:#fffbeb;color:#92400e;border:1px solid #fde68a;">
+      Important
+    </span>
+    <span class="indicator-tag">🌍 FDI</span>
+    <span class="country-tag">Thailand</span>
+    <h3 class="signal-headline">Thailand secures US$43.6bn 1H 2026 investment, up 37% YoY</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">Thailand's foreign and domestic investment applications surged 37% year-on-year to US$43.6 billion (about 1.47 trillion baht) across 1,299 projects in the first half of 2026, driven by digital infrastructure and AI data centre capital. The surge far exceeds the 15% FDI swing threshold.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Supply chain impact</div>
+      <div class="signal-section-text">The investment wave supports Thai industrial and logistics expansion, potentially broadening TLD's Thai customer base and supplier ecosystem.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Financing / FX impact</div>
+      <div class="signal-section-text">Strong FDI supports THB stability and Thai customer credit quality, improving financing conditions for GSE leases in Thailand.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Have the Thailand team map new industrial and logistics projects for GSE leasing opportunities within two weeks.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://www.usatoday.com/press-release/story/38038/thailand-secures-43-6bn-1h-2026-investment-surge-as-big-tech-accelerates-southeast-asia-ai-infrastructure-push-2" target="_blank" rel="noopener">Thailand Secures $43.6bn 1H 2026 Investment Surge as Big Tech Accelerates Southeast Asia AI Infrastructure Push - USA Today</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<div class="signal-card impact-watch">
+  <div class="signal-card-header" style="border-left:4px solid #0369a1;">
+    <span class="signal-badge"
+          style="background:#f0f9ff;color:#0c4a6e;border:1px solid #bae6fd;">
+      Watch
+    </span>
+    <span class="indicator-tag">🌍 FDI</span>
+    <span class="country-tag">Vietnam</span>
+    <h3 class="signal-headline">Vietnam remains top China+1 destination for Samsung, Intel, Foxconn</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">Vietnam has spent four decades building itself into a leading low-cost manufacturing destination, attracting Samsung, Intel, and Foxconn under the China+1 diversification story. The structural trend continues to shift regional manufacturing capacity toward Vietnam.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Supply chain impact</div>
+      <div class="signal-section-text">Continued China+1 relocation into Vietnam expands TLD's potential sourcing base and customer universe, but also adds supply chain complexity and competition for industrial land and labour.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Financing / FX impact</div>
+      <div class="signal-section-text">Sustained FDI supports VND stability and Vietnamese customer financing capacity over the medium term.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Refresh Vietnam market entry and sourcing assessment for the 2027 regional plan; no immediate action.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://vietnamkb.com/economy/fdi-and-manufacturing" target="_blank" rel="noopener">Vietnam Manufacturing &amp; Foreign Direct Investment | Vietnam Knowledge</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<div class="signal-card impact-critical">
+  <div class="signal-card-header" style="border-left:4px solid #dc2626;">
+    <span class="signal-badge"
+          style="background:#fef2f2;color:#991b1b;border:1px solid #fecaca;">
+      Critical
+    </span>
+    <span class="indicator-tag">📊 PMI</span>
+    <span class="country-tag">Philippines</span>
+    <h3 class="signal-headline">ALERT: Philippines PMI 54.9 in August, strongest since December 2016</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">The S&amp;P Global Philippines Manufacturing PMI rose to 54.9 in August 2026 from 51.8 in July, the fourth consecutive month of growth and the strongest improvement since December 2016, well above the 52 threshold. New orders grew at the fastest pace in six months and new export orders returned to growth.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Supply chain impact</div>
+      <div class="signal-section-text">Strong Philippine factory momentum supports industrial demand and customer capex appetite, a positive for TLD's Philippine customer base.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Financing / FX impact</div>
+      <div class="signal-section-text">Strong activity supports PHP stability and customer credit quality, improving lease financing conditions in the Philippines.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Confirm the Philippine commercial pipeline reflects the stronger PMI trend; note the reading is dated August and request the latest print this week.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://tradingeconomics.com/philippines/manufacturing-pmi/news/579705" target="_blank" rel="noopener">Philippines Factory Growth Strongest Since 2016</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<div class="signal-card impact-critical">
+  <div class="signal-card-header" style="border-left:4px solid #dc2626;">
+    <span class="signal-badge"
+          style="background:#fef2f2;color:#991b1b;border:1px solid #fecaca;">
+      Critical
+    </span>
+    <span class="indicator-tag">🌍 FDI</span>
+    <span class="country-tag">Philippines</span>
+    <h3 class="signal-headline">ALERT: Philippines FDI falls 26.5% in first four months of 2026</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">Foreign direct investment inflows into the Philippines fell 26.5% in the first four months of 2026, with the BSP warning lower FDI could weigh on business expansion, hiring, and new projects despite stronger equity investments. The decline far exceeds the 15% FDI swing threshold.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Supply chain impact</div>
+      <div class="signal-section-text">Weaker FDI signals slower Philippine business expansion and capex, reducing near-term demand for industrial equipment and potentially delaying customer investment decisions.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Financing / FX impact</div>
+      <div class="signal-section-text">Lower FDI pressures the PHP and raises country risk premium, increasing financing costs for TLD's Philippine entity and its customers.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Stress-test Philippine lease pipeline and customer credit exposure this week; tighten credit terms on new Philippine leases.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://radar.ph/foreign-investments-in-the-philippines-fall-26-5-in-first-four-months-of-2026" target="_blank" rel="noopener">Foreign investments in the Philippines fall 26.5% in first four months of 2026 | radar</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<div class="signal-card impact-watch">
+  <div class="signal-card-header" style="border-left:4px solid #0369a1;">
+    <span class="signal-badge"
+          style="background:#f0f9ff;color:#0c4a6e;border:1px solid #bae6fd;">
+      Watch
+    </span>
+    <span class="indicator-tag">💱 FX</span>
+    <span class="country-tag">Hong Kong</span>
+    <h3 class="signal-headline">HKMA holds US$440.5bn reserves backing HKD peg at 7.80</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">The Hong Kong Monetary Authority held US$440.5 billion in reserves at end-October 2026 to keep the HKD pinned near 7.80 to the US dollar. The reserve buffer underpins peg credibility.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Supply chain impact</div>
+      <div class="signal-section-text">No direct supply chain impact.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Financing / FX impact</div>
+      <div class="signal-section-text">A credible peg eliminates HKD/USD FX risk for TLD's Hong Kong entity, though USD strength transmits directly into HKD and thus into EUR-reported results.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">No immediate action; continue standard HKD hedging within existing policy.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://www.youtube.com/watch?v=i0y82mK_Kns" target="_blank" rel="noopener">The $440 Billion Promise Behind Every Hong Kong Dollar</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<div class="signal-card impact-watch">
+  <div class="signal-card-header" style="border-left:4px solid #0369a1;">
+    <span class="signal-badge"
+          style="background:#f0f9ff;color:#0c4a6e;border:1px solid #bae6fd;">
+      Watch
+    </span>
+    <span class="indicator-tag">💱 FX</span>
+    <span class="country-tag">Hong Kong</span>
+    <h3 class="signal-headline">HKMA sells HK$9.5bn to counter upward pressure on HKD peg</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">The HKMA intervened by selling HK$9.5 billion to counter upward pressure on the Hong Kong dollar as it approached the strong end of the 7.75-7.85 trading band. The intervention signals shifting capital flows while the peg remains stable.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Supply chain impact</div>
+      <div class="signal-section-text">No direct supply chain impact.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Financing / FX impact</div>
+      <div class="signal-section-text">Upward HKD pressure reflects capital inflows, keeping HKD funding costs low and stable for TLD's Hong Kong entity.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">No immediate action; monitor HKMA interventions for signs of capital flow reversal.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://www.ainvest.com/news/hong-kong-currency-interventions-signal-shifting-capital-flows-peg-stability-2505" target="_blank" rel="noopener">Hong Kong's Currency Interventions Signal Shifting Capital Flows Amid Peg Stability</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<div class="signal-card impact-critical">
+  <div class="signal-card-header" style="border-left:4px solid #dc2626;">
+    <span class="signal-badge"
+          style="background:#fef2f2;color:#991b1b;border:1px solid #fecaca;">
+      Critical
+    </span>
+    <span class="indicator-tag">💱 FX</span>
+    <span class="country-tag">Taiwan</span>
+    <h3 class="signal-headline">ALERT: TWD falls 4.55% vs USD in 2026; record US$8.278bn November outflow</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">Taiwan's central bank reported the NT dollar fell 4.55% against the US dollar in 2026 through November 27, exceeding the 3% threshold, while the US dollar index rose 5.52%. Foreign and Chinese investors netted out a record US$8.278 billion in November, with reserves falling to US$589.638 billion largely due to intervention.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Supply chain impact</div>
+      <div class="signal-section-text">TWD weakness improves Taiwanese export competitiveness and supports industrial activity, a positive for TLD's Taiwan-linked supplier and customer base.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Financing / FX impact</div>
+      <div class="signal-section-text">The 4.55% TWD depreciation raises the EUR-translated cost base for TLD's Taiwan entity and increases translation risk; record outflows signal capital flow volatility requiring active hedging.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Escalate Taiwan FX exposure to CFO APAC within 48 hours; review and adjust TWD hedging ratios immediately.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://effectstory.com/en/articles/foreign-chinese-investors-record-net-outflow-november-2026" target="_blank" rel="noopener">Foreign, Chinese investors net out record US$8.278 billion in Nov. | EffectStory</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<div class="signal-card impact-important">
+  <div class="signal-card-header" style="border-left:4px solid #d97706;">
+    <span class="signal-badge"
+          style="background:#fffbeb;color:#92400e;border:1px solid #fde68a;">
+      Important
+    </span>
+    <span class="indicator-tag">🌍 FDI</span>
+    <span class="country-tag">Taiwan</span>
+    <h3 class="signal-headline">Foreign investors sell over TWD 3.5 trillion in Taiwan stocks in 2026</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">Foreign investors sold more than TWD 3.5 trillion in the Taiwan stock market in 2026, reflecting sustained portfolio outflows amid USD strength and risk aversion. The selling pressure weighs on the TWD and domestic asset prices.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Supply chain impact</div>
+      <div class="signal-section-text">No direct supply chain impact.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Financing / FX impact</div>
+      <div class="signal-section-text">Sustained equity outflows pressure the TWD and raise Taiwan country risk premium, increasing financing costs for TLD's Taiwan entity and its customers.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Factor Taiwan risk premium into intercompany funding decisions this week; monitor for capital control signals.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://www.gate.com/en-us/news/detail/foreign-investors-sell-over-35-trillion-twd-in-taiwan-stock-market-in-2026-17943225" target="_blank" rel="noopener">Foreign Investors Sell Over 3.5 Trillion TWD in Taiwan Stock Market in 2026 | Gate US</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<div class="signal-card impact-watch">
+  <div class="signal-card-header" style="border-left:4px solid #0369a1;">
+    <span class="signal-badge"
+          style="background:#f0f9ff;color:#0c4a6e;border:1px solid #bae6fd;">
+      Watch
+    </span>
+    <span class="indicator-tag">💱 FX</span>
+    <span class="country-tag">Taiwan</span>
+    <h3 class="signal-headline">Taiwan FX reserves fall to US$600.8bn; foreign holdings 292% of reserves</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">Taiwan's foreign exchange reserves fell to US$600.8 billion in September 2026, while foreign investors' holdings of domestic stocks, bonds, and TWD deposits totalled US$1,742.6 billion, about 292% of total reserves. The high ratio signals vulnerability to rapid capital flight.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Supply chain impact</div>
+      <div class="signal-section-text">No direct supply chain impact.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Financing / FX impact</div>
+      <div class="signal-section-text">The elevated foreign liability-to-reserve ratio raises TWD volatility risk and country risk premium, a concern for TLD's Taiwan entity treasury and customer financing.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Include Taiwan in the weekly treasury risk dashboard; no immediate action beyond monitoring.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="http://tradingeconomics.com/taiwan/foreign-exchange-reserves" target="_blank" rel="noopener">Taiwan Foreign Exchange Reserves</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<div class="signal-card impact-watch">
+  <div class="signal-card-header" style="border-left:4px solid #0369a1;">
+    <span class="signal-badge"
+          style="background:#f0f9ff;color:#0c4a6e;border:1px solid #bae6fd;">
+      Watch
+    </span>
+    <span class="indicator-tag">📊 PMI</span>
+    <span class="country-tag">Singapore</span>
+    <h3 class="signal-headline">Singapore PMI 51.5 in November, 16th consecutive month of expansion</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">Singapore's manufacturing PMI rose to 51.5 in November 2026, marking the 16th consecutive month above the 50 threshold, according to SIPMM. The reading sits below the 52 critical threshold but confirms steady expansion.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Supply chain impact</div>
+      <div class="signal-section-text">Steady Singapore manufacturing supports regional supply chain stability and the city-state's role as a logistics and financing hub for TLD's APAC operations.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Financing / FX impact</div>
+      <div class="signal-section-text">Stable Singapore activity supports SGD and low financing costs, a favourable environment for TLD's Singapore regional treasury and entity operations.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">No immediate action; monitor for a move above 52 which would trigger a CRITICAL flag.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://www.facebook.com/southeastasianews001/posts/singapore-manufacturing-pmi-rises-to-515-extending-expansion-to-16-consecutive-m/122156424063233647" target="_blank" rel="noopener">Southeast Asia News  on Facebook: "SINGAPORE MANUFACTURING PMI RISES TO 51.5, EXTENDING EXPANSION TO 16 CONSECUTIVE MONTHS シンガポール製造業PMI…"</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<div class="signal-card impact-watch">
+  <div class="signal-card-header" style="border-left:4px solid #0369a1;">
+    <span class="signal-badge"
+          style="background:#f0f9ff;color:#0c4a6e;border:1px solid #bae6fd;">
+      Watch
+    </span>
+    <span class="indicator-tag">📊 PMI</span>
+    <span class="country-tag">Malaysia</span>
+    <h3 class="signal-headline">Malaysia PMI returns to expansion at 51.0 in October from 49.9</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">Malaysia's S&amp;P Global Manufacturing PMI rose to 51.0 in October 2026 from 49.9 in September, returning to expansionary territory and marking the strongest improvement since April 2026. The reading signals continued growth in industrial production and overall economic activity.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Supply chain impact</div>
+      <div class="signal-section-text">The return to expansion supports Malaysian industrial demand and supplier reliability, a positive for TLD's regional sourcing and customer base.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Financing / FX impact</div>
+      <div class="signal-section-text">Improving activity supports MYR stability and Malaysian customer credit quality, easing lease financing conditions.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Note the recovery in Malaysia for Q1 2027 planning; monitor the December print for confirmation above 50.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://www.thestar.com.my/business/business-news/2026/11/03/malaysia039s-manufacturing-sector-to-support-economic-growth-in-4q26" target="_blank" rel="noopener">Malaysia's manufacturing sector to support economic growth in 4Q26 | The Star</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<div class="signal-card impact-critical">
+  <div class="signal-card-header" style="border-left:4px solid #dc2626;">
+    <span class="signal-badge"
+          style="background:#fef2f2;color:#991b1b;border:1px solid #fecaca;">
+      Critical
+    </span>
+    <span class="indicator-tag">🏦 MONETARY</span>
+    <span class="country-tag">Australia</span>
+    <h3 class="signal-headline">ALERT: RBA raised cash rate to 4.85%, fifth hike of 2026, plus 125bps YTD</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">The RBA raised the cash rate to 4.85% on 3 November in a split six-to-three vote, the fifth hike of 2026, taking cumulative tightening to 125 basis points for the year. The RBA expects inflation to stay above 3% and not reach the top of its 2-3% target range until late 2027.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Supply chain impact</div>
+      <div class="signal-section-text">Higher Australian rates raise the cost of capital for Australian industrial customers, potentially slowing capex and GSE purchase decisions.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Financing / FX impact</div>
+      <div class="signal-section-text">The 4.85% cash rate raises financing costs for TLD's Australia entity and its customers, increasing lease pricing pressure and supporting AUD strength which raises the EUR-translated cost base.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Re-price Australian lease financing assumptions and review customer credit affordability within one week.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://www.aussie.com.au/insights/news/expert-predictions-rba-rates" target="_blank" rel="noopener">What experts predict for the RBA’s December 2026 interest rate decision | Aussie</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<div class="signal-card impact-important">
+  <div class="signal-card-header" style="border-left:4px solid #d97706;">
+    <span class="signal-badge"
+          style="background:#fffbeb;color:#92400e;border:1px solid #fde68a;">
+      Important
+    </span>
+    <span class="indicator-tag">🏦 MONETARY</span>
+    <span class="country-tag">Australia</span>
+    <h3 class="signal-headline">RBA expected to hold at 4.85% on 8 December amid persistent inflation</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">The RBA is expected to hold the Official Cash Rate at 4.85% at its final 2026 meeting on 8 December after 125 basis points of hikes during the year, with inflation above 3% and slower growth. A hold would pause the tightening cycle.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Supply chain impact</div>
+      <div class="signal-section-text">A rate hold provides near-term stability for Australian customer capex planning and GSE purchase decisions.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Financing / FX impact</div>
+      <div class="signal-section-text">Holding at 4.85% keeps Australian financing costs elevated but stable, allowing TLD's Australia entity to finalise 2027 lease pricing with greater certainty.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Confirm the 8 December RBA decision outcome and update Australia lease pricing models accordingly this week.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://www.aussie.com.au/insights/news/expert-predictions-rba-rates" target="_blank" rel="noopener">What experts predict for the RBA’s December 2026 interest rate decision | Aussie</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<div class="signal-card impact-important">
+  <div class="signal-card-header" style="border-left:4px solid #d97706;">
+    <span class="signal-badge"
+          style="background:#fffbeb;color:#92400e;border:1px solid #fde68a;">
+      Important
+    </span>
+    <span class="indicator-tag">🏦 MONETARY</span>
+    <span class="country-tag">New Zealand</span>
+    <h3 class="signal-headline">RBNZ raises OCR to 3.00% from 2.75%, highest since August 2025</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">The RBNZ raised the Official Cash Rate to 3.00% on 9 December 2026 from 2.75% in October, a 25 basis point hike and the highest reading since August 2025, in line with forecasts. The move extends New Zealand's tightening cycle.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Supply chain impact</div>
+      <div class="signal-section-text">Higher NZ rates modestly raise the cost of capital for New Zealand industrial customers, a minor drag on capex appetite in a secondary market.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Financing / FX impact</div>
+      <div class="signal-section-text">The 25bps hike supports NZD strength and raises financing costs for TLD's New Zealand exposure, increasing EUR-translated cost base and customer lease costs.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Update New Zealand lease pricing and FX assumptions within one week; no emergency action given the modest 25bps move.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://forexfundamentals.com/economic-calendar/rbnz/2026-12-09" target="_blank" rel="noopener">RBNZ Interest Rate Decision 9 December 2026: 3% vs 3.0% Forecast | Forex Fundamentals</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<div class="signal-card impact-watch">
+  <div class="signal-card-header" style="border-left:4px solid #0369a1;">
+    <span class="signal-badge"
+          style="background:#f0f9ff;color:#0c4a6e;border:1px solid #bae6fd;">
+      Watch
+    </span>
+    <span class="indicator-tag">🔗 SUPPLY_CHAIN</span>
+    <span class="country-tag">Regional</span>
+    <h3 class="signal-headline">China+1 strategy drives manufacturing relocation to India, Vietnam, Indonesia</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">Major global corporations and contract manufacturers including Apple and MGA Entertainment are adopting the China+1 strategy, expanding production to India, Mexico, and Vietnam. The trend continues to reshape regional manufacturing footprints.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Supply chain impact</div>
+      <div class="signal-section-text">China+1 relocation expands TLD's potential sourcing and customer base across India, Vietnam, and Indonesia, but adds supply chain complexity and requires regional footprint adaptation.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Financing / FX impact</div>
+      <div class="signal-section-text">Diversification supports long-term FDI and currency stability in recipient markets, improving financing conditions for TLD's regional entities over the medium term.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Incorporate China+1 relocation mapping into the 2027 regional strategic plan; no immediate action.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://chandra-asri.com/en/blog/china-plus-one-strategy" target="_blank" rel="noopener">China Plus One Strategy: Is Indonesia in the Market?</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<div class="signal-card impact-watch">
+  <div class="signal-card-header" style="border-left:4px solid #0369a1;">
+    <span class="signal-badge"
+          style="background:#f0f9ff;color:#0c4a6e;border:1px solid #bae6fd;">
+      Watch
+    </span>
+    <span class="indicator-tag">💱 FX</span>
+    <span class="country-tag">Mainland China (context for APAC ex-China)</span>
+    <h3 class="signal-headline">PBoC cuts FX reserve requirement to slow yuan depreciation near 6.94/USD</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">China's central bank cut the foreign exchange reserve requirement ratio for banks to slow a rapidly weakening yuan, which trades near 6.94 per US dollar, its lowest in over two years. The move signals concern over capital outflows and currency pressure.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Supply chain impact</div>
+      <div class="signal-section-text">A weaker yuan improves Chinese export competitiveness, intensifying cost competition for TLD's non-China regional manufacturing and sourcing footprint.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Financing / FX impact</div>
+      <div class="signal-section-text">Yuan weakness pressures other Asian currencies via trade competition and raises regional FX volatility, a translation risk for TLD's APAC entities reporting in EUR.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Factor yuan weakness into regional FX hedging assumptions and competitor pricing analysis this week.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://www.wsj.com/finance/currencies/chinas-central-bank-moves-to-slow-yuan-depreciation-11662382433?eafs_enabled=false" target="_blank" rel="noopener">China’s Central Bank Moves to Slow Yuan Depreciation  - WSJ</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<details style="margin-top:12px;">
+  <summary style="font-size:12px;color:#94a3b8;cursor:pointer;padding:8px 4px;
+                  user-select:none;list-style:none;">
+    <span style="font-size:10px;background:#f1f5f9;border:1px solid #e2e8f0;
+                 border-radius:20px;padding:2px 8px;color:#64748b;font-weight:600;">
+      + 4 background items
+    </span>
+    <span style="color:#94a3b8;margin-left:8px;">— no immediate action, click to expand</span>
+  </summary>
+  <ul style="list-style:none;padding:12px 16px;margin-top:8px;
+             background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;">
+    <li style="font-size:13px;color:#64748b;padding:3px 0;"><a href="https://www.wealthbranch.com/calendar/economic/kr/manufacturing-pmi" target="_blank" rel="noopener" style="color:#2563eb;text-decoration:none;">Korea PMI historical data shows 51.1 in March, mild expansion trend</a> <span style="color:#94a3b8;">[South Korea]</span> <span style="color:#94a3b8;">— Tavily Search</span></li><li style="font-size:13px;color:#64748b;padding:3px 0;"><a href="https://hongkongwire.com/chinas-hong-kong-growth-boosts-the-economy-in-2026" target="_blank" rel="noopener" style="color:#2563eb;text-decoration:none;">Hong Kong growth boosted by steady 5% mainland China Q1 GDP</a> <span style="color:#94a3b8;">[Hong Kong]</span> <span style="color:#94a3b8;">— Tavily Search</span></li><li style="font-size:13px;color:#64748b;padding:3px 0;"><a href="https://www.europarl.europa.eu/thinktank/lv/document/EPRS_BRI(2026)799346" target="_blank" rel="noopener" style="color:#2563eb;text-decoration:none;">RCEP 15-country trade pact eases cross-border operations across APAC</a> <span style="color:#94a3b8;">[Regional]</span> <span style="color:#94a3b8;">— Tavily Search</span></li><li style="font-size:13px;color:#64748b;padding:3px 0;"><a href="https://www.europarl.europa.eu/thinktank/lv/document/EPRS_BRI(2026)799346" target="_blank" rel="noopener" style="color:#2563eb;text-decoration:none;">CPTPP and EU step up trade integration across Asia-Pacific</a> <span style="color:#94a3b8;">[Regional]</span> <span style="color:#94a3b8;">— Tavily Search</span></li>
+  </ul>
+</details>
+
+  <hr class="section-divider">
+
+  <div class="section-header"><h2>To watch this week</h2></div><div class="watch-panel"><div class="watch-panel-label">Key indicators &amp; thresholds</div><ol><li>Taiwan TWD/USD and EUR rate — flag if depreciation exceeds 5% in 30 days or outflows accelerate beyond the US$8.278 billion November record.</li><li>South Korea Manufacturing PMI — flag CRITICAL if it breaks below 50 for the first time in 2026, signalling contraction.</li><li>Philippines FDI trend — monitor whether the 26.5% YoY decline deepens beyond 30% in the next quarterly print.</li></ol></div>
+
+  <div class="risk-panel"><div class="risk-panel-label">Main risk</div><div class="risk-panel-text">Taiwan FX volatility and record capital outflows combined with elevated Australian rates could raise TLD's regional financing costs and EUR translation losses simultaneously.</div></div>
+
+  <div class="opp-panel"><div class="opp-panel-label">Main opportunity</div><div class="opp-panel-text">Strong manufacturing expansion in Indonesia (54.8), Japan (53.6), and the Philippines (54.9) plus Thailand's US$43.6 billion investment surge create a substantial GSE leasing and sales pipeline for 2027.</div></div>
+
+  <div class="sources-panel">
+    <div class="sources-panel-label">Monitored sources (scraped + Tavily)</div>
+    <ul>
+      <li>Nikkei Asia</li><li>Reuters Asia Pacific</li><li>Bloomberg Asia</li><li>Financial Times — Asia-Pacific</li><li>Channel News Asia — Business</li><li>The Business Times (Singapore)</li><li>VnExpress International</li><li>Bangkok Post — Business</li><li>The Jakarta Post — Business</li><li>Inquirer Business (Philippines)</li><li>The Economic Times — India</li><li>The Korea Herald — Business</li><li>Taipei Times — Business</li><li>South China Morning Post — Economy (HK)</li><li>Australian Financial Review — Economy</li><li>RNZ Pacific</li><li>Trading Economics — Asia</li>
+      <li>Tavily Search (country-tiered queries, primary + secondary + Oceania)</li>
+    </ul>
+  </div>
+
+</div>
+
+<div class="page-footer">
+  APAC Economic Watch (ex-Mainland China) · TLD Group / Alvest · Powered by DeepSeek + Tavily · December 12, 2026
+</div>
+
+</div>
+</body>
+</html>
