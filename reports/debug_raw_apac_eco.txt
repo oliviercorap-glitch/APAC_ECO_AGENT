@@ -1,358 +1,166 @@
 ===SIGNAL_START===
 SIGNAL_ID: 1
-IMPACT: IMPORTANT
-COUNTRY: Regional
+IMPACT: WATCH
+COUNTRY: South Korea
 INDICATOR: PMI
-HEADLINE: US factory output contracts, slowing US business activity — external demand risk
-READING: A US survey shows business activity slowing sharply with factory output contracting, signalling softening US industrial demand. As the US is the largest end-market for APAC ex-China exports, this is a leading indicator of weaker order books for regional manufacturers.
-SUPPLY_CHAIN_IMPACT: Softer US demand could reduce order volumes for TLD's APAC supplier base and customers tied to US-bound export manufacturing, particularly in Vietnam, Thailand, and Malaysia. No immediate sourcing disruption, but watch for inventory destocking.
-FINANCE_FX_IMPACT: Weaker US activity typically pressures the USD and could ease regional FX depreciation pressure, but also signals lower export revenues for APAC entities. Customer capex appetite for GSE purchases may soften if US-linked order books decline.
-ACTION: CFO APAC to stress-test Q1 2027 revenue assumptions against a US demand slowdown scenario and monitor US PMI prints weekly for confirmation of a sustained contraction.
+HEADLINE: Korean business confidence rises to 79; manufacturing PMI data unavailable
+READING: The Trading Economics page returned business confidence at 79.00 points for November 2026 (up from 78.00), capacity utilisation at 106.80 (October), and auto production at 380,982 units (up from 346,564). The actual S&P Global manufacturing PMI reading was not captured in the excerpt, so no threshold assessment is possible.
+SUPPLY_CHAIN_IMPACT: No direct supply chain impact until the headline PMI is confirmed; Korea is a key component and machinery supplier to TLD's regional footprint, so a sub-48 print would warrant sourcing review.
+FINANCE_FX_IMPACT: No direct FX or financing impact from this data point; Korean won exposure on TLD's Korean entity remains unquantified pending the PMI release.
+ACTION: Regional finance team to pull the December S&P Global Korea Manufacturing PMI directly from the data vendor within 48 hours and confirm whether it breaches the 48/52 thresholds.
 ===SIGNAL_END===
 
 ===SIGNAL_START===
 SIGNAL_ID: 2
-IMPACT: WATCH
-COUNTRY: Singapore
-INDICATOR: TRADE
-HEADLINE: Singapore and Canada to exchange economic framework during PM Wong visit
-READING: Singapore's PM and Canada's PM will exchange an economic framework during a two-day Ottawa visit, signalling deepening bilateral economic cooperation. This is a diplomatic signal with potential trade and investment facilitation implications.
-SUPPLY_CHAIN_IMPACT: No direct supply chain impact, but a Singapore-Canada framework could ease cross-border operations for TLD's Singapore entity if it expands North American sourcing or partnerships.
-FINANCE_FX_IMPACT: No immediate FX or financing impact. Longer-term, bilateral frameworks can support investment flows and reduce regulatory friction for Singapore-based entities.
-ACTION: No immediate action; flag for treasury review if the framework includes specific trade or investment provisions relevant to TLD's Singapore operations.
+IMPACT: CRITICAL
+COUNTRY: India
+INDICATOR: PMI
+HEADLINE: ALERT — India Manufacturing PMI at 55.7, firmly above 52 expansion threshold
+READING: India's S&P Global Manufacturing PMI printed 55.7 on 1 December 2026, well above the 52 expansion threshold and signalling robust industrial momentum. FDI net inflows rose to 1.03% of GDP (December 2025) from 0.72% previously, a roughly 43% increase, alongside GDP of approximately USD 3.96 trillion.
+SUPPLY_CHAIN_IMPACT: Strong Indian manufacturing activity supports China+1 diversification into India and raises the likelihood of new industrial customers and component sourcing options for TLD outside China. TLD should assess Indian supplier qualification and local assembly or service partnerships to capture the capex cycle.
+FINANCE_FX_IMPACT: Robust growth and rising FDI support the rupee and reduce country risk premium, lowering hedging and intercompany funding costs for any Indian entity or JV. Customer financing conditions for GSE leases in India are improving as industrial balance sheets strengthen.
+ACTION: CFO APAC to commission a 30-day India market entry and supplier qualification review, and instruct treasury to reassess INR hedging costs given the improved FDI backdrop.
 ===SIGNAL_END===
 
 ===SIGNAL_START===
 SIGNAL_ID: 3
-IMPACT: IMPORTANT
-COUNTRY: Regional
-INDICATOR: MONETARY
-HEADLINE: Top Fed official signals more tightening in 2027 — global rate risk
-READING: A top US Federal Reserve official expects additional interest rate tightening in 2027, signalling a hawkish US monetary stance. This contrasts with the recent 25bp Fed cut and creates uncertainty for global rate trajectories.
-SUPPLY_CHAIN_IMPACT: No direct supply chain impact, but higher US rates could strengthen the USD, raising input costs for APAC manufacturers importing USD-denominated components.
-FINANCE_FX_IMPACT: Hawkish Fed signals could pressure APAC currencies (already weak in India, Indonesia, Taiwan) and raise USD-denominated financing costs for TLD regional entities. Customer financing conditions for GSE leases may tighten if global rates rise.
-ACTION: CFO APAC to review USD-denominated debt exposure and consider hedging or refinancing before potential 2027 tightening; monitor Fed communications for confirmation.
+IMPACT: WATCH
+COUNTRY: Indonesia
+INDICATOR: FDI
+HEADLINE: Indonesia records USD 8.5bn foreign capital inflow in Q2 2026
+READING: Bank Indonesia's acting governor reported USD 8.5 billion of foreign investment inflows in Q2 2026, concentrated in government securities (SBN) rather than direct investment. The composition signals portfolio-driven flows that are more volatile than FDI and sensitive to rate differentials.
+SUPPLY_CHAIN_IMPACT: Portfolio-heavy inflows do not directly translate into manufacturing capacity, so no immediate supply chain impact; however, sustained inflows support IDR stability, which is positive for imported component costs.
+FINANCE_FX_IMPACT: Strong SBN demand supports IDR and compresses sovereign yields, lowering Indonesia's country risk premium and the cost of any IDR-denominated financing for TLD's Indonesian customers. Watch for reversal risk if global rate differentials narrow.
+ACTION: Treasury to monitor the portfolio-versus-FDI composition monthly and flag any outflow exceeding 15% of the Q2 inflow level as a currency stability risk.
 ===SIGNAL_END===
 
 ===SIGNAL_START===
 SIGNAL_ID: 4
-IMPACT: WATCH
-COUNTRY: Regional
-INDICATOR: MONETARY
-HEADLINE: Fed cut 25bps last week; China's US Treasury holdings at 18-year low
-READING: The US Fed cut its benchmark rate by 25bps citing persistent inflation, while China's holdings of US Treasuries hit an 18-year low amid US debt concerns. This signals both easing and structural demand shifts in global bond markets.
-SUPPLY_CHAIN_IMPACT: No direct supply chain impact.
-FINANCE_FX_IMPACT: The 25bp Fed cut is modest easing that could slightly reduce USD financing costs for TLD entities, but China's Treasury sell-off raises US yield risk and could offset the benefit. Watch for USD volatility affecting APAC FX translation.
-ACTION: Treasury to monitor US Treasury yield movements and assess impact on TLD's USD-denominated intercompany funding costs; no immediate action required.
+IMPACT: IMPORTANT
+COUNTRY: Thailand
+INDICATOR: FDI
+HEADLINE: Thailand targets THB 900bn–1trn (USD 27.5–30.5bn) realised FDI in 2026
+READING: The Thai government has designated 2026 a "Year of Investment" with a realised FDI target of THB 900 billion to 1 trillion, approximately USD 27.5–30.5 billion, per Deputy PM and Finance Minister Ekniti Nitithanprapas. The target represents a substantial policy push to attract manufacturing relocation.
+SUPPLY_CHAIN_IMPACT: A large FDI push into Thai manufacturing creates potential new industrial customers and supplier capacity for TLD's regional footprint, particularly in automotive and electronics-adjacent GSE component sourcing. TLD should map which promoted sectors align with its equipment and leasing customer base.
+FINANCE_FX_IMPACT: Successful FDI realisation would support THB and lower Thailand's risk premium, easing financing costs for TLD's Thai entity and local customers. Failure to hit target would leave THB exposed to depreciation pressure.
+ACTION: Regional finance team to obtain the BOI promoted-sector list within one week and identify TLD-relevant customer segments; treasury to track monthly FDI realisation against the THB 900bn run-rate.
 ===SIGNAL_END===
 
 ===SIGNAL_START===
 SIGNAL_ID: 5
-IMPACT: WATCH
-COUNTRY: Japan
-INDICATOR: PMI
-HEADLINE: Japan Manufacturing PMI confirmed at 54.5 in May, down from 55.1
-READING: Japan's Manufacturing PMI was confirmed at 54.5 in May 2026, down from 55.1 in April (the highest since January 2022), but still firmly in expansion territory. The reading signals continued industrial health despite a modest slowdown.
-SUPPLY_CHAIN_IMPACT: Japan's sustained manufacturing expansion supports TLD's Japanese supplier and customer base; no disruption to regional sourcing. The slight deceleration warrants monitoring but remains above the 52 expansion threshold.
-FINANCE_FX_IMPACT: No direct FX or financing impact from this PMI reading. Japan's industrial health supports stable JPY-denominated business conditions for TLD's Japan entity.
-ACTION: No immediate action; continue monitoring Japan PMI monthly for any drop below 52.
+IMPACT: IMPORTANT
+COUNTRY: Hong Kong
+INDICATOR: FX
+HEADLINE: HKD peg under scrutiny as Aggregate Balance swings HK$249bn in six weeks
+READING: Two developments are pressuring the 40-year-old HKD linked exchange rate system: the first-ever withdrawal from the Exchange Fund for fiscal purposes and HK$249 billion of Aggregate Balance swings over six weeks that transmitted directly into mortgage and SME funding costs. The transmission mechanism is working, but the amplitude is unusually large.
+SUPPLY_CHAIN_IMPACT: No direct supply chain impact; Hong Kong functions primarily as TLD's regional finance and treasury hub rather than a manufacturing location.
+FINANCE_FX_IMPACT: HK$249 billion of Aggregate Balance volatility directly raises HKD funding costs for TLD's Hong Kong entity and its SME customers, and the Exchange Fund withdrawal weakens the buffer against peg stress. Any widening of HKD rates versus USD raises the cost of HKD-denominated intercompany lending and hedging.
+ACTION: Treasury to stress-test HKD liquidity and funding cost scenarios at plus 100bps within 48 hours, and confirm the Hong Kong entity's access to USD liquidity lines as a contingency.
 ===SIGNAL_END===
 
 ===SIGNAL_START===
 SIGNAL_ID: 6
-IMPACT: IMPORTANT
-COUNTRY: South Korea
-INDICATOR: PMI
-HEADLINE: South Korea PMI strong in September — new orders at 2021 highs, exports fastest since 2011
-READING: South Korea's September 2026 Manufacturing PMI shows strong expansion with new orders rising at the fastest rate since February 2021 and exports at the fastest pace since March 2011. Semiconductor and automotive demand are driving the surge.
-SUPPLY_CHAIN_IMPACT: Strong Korean manufacturing expansion signals robust regional industrial demand and potential sourcing opportunities for TLD's Korean supply chain. The export surge suggests healthy cross-border trade flows.
-FINANCE_FX_IMPACT: Strong Korean exports support KRW stability and reduce FX translation risk for TLD's Korea entity. Healthy industrial conditions support customer capex appetite for GSE.
-ACTION: CFO APAC to note Korea's strong industrial momentum for Q4 2026 planning; no immediate action but monitor for sustainability into 2027.
+IMPACT: WATCH
+COUNTRY: Taiwan
+INDICATOR: FX
+HEADLINE: Taiwan dollar recovers 0.7% to 32.8 after breaching 33 per USD
+READING: The TWD appreciated around 0.7% to 32.8 per USD after briefly weakening past 33, its weakest since April 2025, driven initially by a global technology selloff weighing on Taiwan's tech-heavy market. The move is below the 3% threshold but the 33 level is a psychological marker worth tracking.
+SUPPLY_CHAIN_IMPACT: Taiwan is a critical electronics and component sourcing market; TWD weakness below 33 would raise the EUR cost of Taiwanese components for TLD's regional supply chain, while the recovery partially offsets that pressure.
+FINANCE_FX_IMPACT: At 32.8 per USD the TWD move is within tolerance, but a sustained break above 33 would increase translation and sourcing costs for TLD's Taiwan-exposed operations. No immediate hedging action required.
+ACTION: Treasury to set an alert at TWD 33.5 per USD and review any unhedged Taiwan component purchase exposure this week.
 ===SIGNAL_END===
 
 ===SIGNAL_START===
 SIGNAL_ID: 7
-IMPACT: WATCH
-COUNTRY: South Korea
-INDICATOR: MONETARY
-HEADLINE: Bank of Korea holds rates at 2.50% through 2026 amid volatile won
-READING: The Bank of Korea is expected to keep its key rate unchanged at 2.50% through 2026, as policymakers grapple with a volatile currency and an overheating housing market. The Reuters poll confirms a steady policy stance.
-SUPPLY_CHAIN_IMPACT: No direct supply chain impact.
-FINANCE_FX_IMPACT: Stable Korean rates at 2.50% provide predictable financing costs for TLD's Korea entity and customers. However, KRW volatility remains a translation risk for EUR-reported results.
-ACTION: Treasury to monitor KRW volatility and assess hedging needs for TLD's Korea entity; no rate-driven action required.
+IMPACT: INFO
+COUNTRY: Bhutan
+INDICATOR: FDI
+HEADLINE: Bhutan secures Nu 329.16bn in FDI commitments as of October 2026
+READING: Bhutan has secured FDI commitments worth Nu 329.16 billion through projects with business licences and in-principle approval, according to the Minister of Industry, Commerce and Employment. The figure reflects commitments rather than realised inflows and Bhutan is a small, frontier market.
+SUPPLY_CHAIN_IMPACT: No direct supply chain impact; Bhutan is outside TLD's core commercial footprint and the commitments are not yet realised.
+FINANCE_FX_IMPACT: No direct FX or financing impact on TLD's regional entities; noted only as background on South Asia frontier investment momentum.
+ACTION: No action required; retain as background context for South Asia frontier monitoring.
 ===SIGNAL_END===
 
 ===SIGNAL_START===
 SIGNAL_ID: 8
-IMPACT: IMPORTANT
-COUNTRY: India
+IMPACT: WATCH
+COUNTRY: Malaysia
 INDICATOR: PMI
-HEADLINE: India Manufacturing PMI rises to 55.7 in November — strongest in nine months
-READING: India's HSBC Manufacturing PMI rose to 55.7 in November 2026 from 54.7 in October, the strongest expansion in nine months, with new orders increasing at a faster pace. This confirms India's manufacturing momentum.
-SUPPLY_CHAIN_IMPACT: India's strong manufacturing expansion supports TLD's India sourcing and customer base; the acceleration in new orders signals growing industrial capex appetite. India remains a key China+1 beneficiary.
-FINANCE_FX_IMPACT: Strong Indian manufacturing supports INR stability and customer financing conditions for GSE leases in India. However, the rupee remains under pressure from energy shocks and capital outflows.
-ACTION: CFO APAC to factor India's strong PMI into Q1 2027 demand assumptions; monitor INR for FX translation impact on TLD's India entity.
+HEADLINE: Malaysia Manufacturing PMI rises to 51.0, strongest in six months
+READING: Malaysia's S&P Global Manufacturing PMI increased to 51.0 in October 2026 from 49.9 in September, which had marked the first contraction in four months. Output and new orders returned to growth, making this the strongest factory reading since April.
+SUPPLY_CHAIN_IMPACT: The return to expansion at 51.0 supports Malaysia as a viable China+1 sourcing and assembly location for TLD components, though the reading remains below the 52 strong-expansion threshold. Watch for a second consecutive month above 50 to confirm the trend.
+FINANCE_FX_IMPACT: Improving manufacturing momentum is mildly supportive for MYR and reduces near-term customer credit stress among Malaysian industrial lessees. No immediate financing cost impact.
+ACTION: Regional finance team to confirm the November and December Malaysia PMI prints; escalate to IMPORTANT if the reading crosses above 52.
 ===SIGNAL_END===
 
 ===SIGNAL_START===
 SIGNAL_ID: 9
-IMPACT: CRITICAL
-COUNTRY: India
-INDICATOR: FX
-HEADLINE: ALERT — Rupee hits record low of 95/USD amid tariff-driven outflows
-READING: The Indian rupee has hit an all-time low of 95 against the US dollar, driven by Trump tariffs, foreign capital outflows, and energy shocks. The RBI has intervened but the currency remains under sustained pressure.
-SUPPLY_CHAIN_IMPACT: A weak rupee makes Indian exports more competitive, potentially boosting India's manufacturing and TLD's India customer base. However, it raises import costs for USD-denominated components, affecting TLD's India supply chain costs.
-FINANCE_FX_IMPACT: The rupee's depreciation exceeds the 3% threshold, creating significant FX translation risk for TLD's India entity results reported in EUR. Customer financing costs for USD-denominated GSE leases in India will rise, potentially dampening demand.
-ACTION: CFO APAC to immediately review INR exposure hedging for TLD's India entity and assess customer financing impact; consider re-pricing USD-denominated leases in India within 48 hours.
+IMPACT: WATCH
+COUNTRY: Regional
+INDICATOR: TRADE
+HEADLINE: CLMV bloc trade exceeds USD 1trn, 23.8% of ASEAN total
+READING: Combined trade of Cambodia, Laos, Myanmar and Vietnam with the world exceeded USD 1 trillion in 2025, accounting for 23.8% of ASEAN's total trade, with the four countries deepening trade and investment ties. The bloc is consolidating as a manufacturing and trade corridor.
+SUPPLY_CHAIN_IMPACT: Deepening CLMV integration supports Vietnam's role as a primary China+1 manufacturing destination and opens lower-cost sourcing corridors for TLD components. Improved intra-bloc trade facilitation can reduce customs and logistics costs for cross-border equipment flows.
+FINANCE_FX_IMPACT: Stronger trade fundamentals support VND and regional currency stability, reducing FX translation risk on TLD's Vietnam entity results reported in EUR. No immediate financing cost change.
+ACTION: Regional finance team to review customs and logistics cost assumptions for Vietnam-sourced components within 30 days, factoring in CLMV trade facilitation gains.
 ===SIGNAL_END===
 
 ===SIGNAL_START===
 SIGNAL_ID: 10
-IMPACT: IMPORTANT
-COUNTRY: India
-INDICATOR: FDI
-HEADLINE: India leans on diaspora deposits as rupee faces pressure; FDI near $100bn
-READING: India attracted nearly $100 billion in gross FDI in FY ended March 2026, but this remains below the $150 billion-plus in remittances. The government is leaning on NRI deposits to support the rupee amid energy shocks.
-SUPPLY_CHAIN_IMPACT: India's FDI inflows support manufacturing capacity expansion and China+1 diversification, benefiting TLD's India sourcing and customer base. However, reliance on diaspora deposits signals structural external vulnerability.
-FINANCE_FX_IMPACT: FDI inflows provide some offset to rupee depreciation pressure, but the shift toward debt-like diaspora deposits raises external stability concerns. TLD's India entity should monitor repatriation and capital flow risks.
-ACTION: Treasury to monitor India's FDI and remittance trends monthly; assess whether NRI deposit reliance poses any repatriation risk for TLD's India entity.
+IMPACT: CRITICAL
+COUNTRY: Australia
+INDICATOR: MONETARY
+HEADLINE: ALERT — RBA hikes to 3.85%, first major central bank to tighten in 2026
+READING: The Reserve Bank of Australia raised its key rate to 3.85% on 3 February 2026, becoming the first major economy to hike in 2026 after judging inflation pressures persistent enough to warrant renewed restraint. The move breaks with global easing peers and signals a higher-for-longer Australian rate path.
+SUPPLY_CHAIN_IMPACT: No direct supply chain impact; Australia is primarily a customer and leasing market for TLD rather than a manufacturing or sourcing location.
+FINANCE_FX_IMPACT: Higher AUD rates raise financing costs for TLD's Australian entity and for Australian customers financing GSE leases and purchases, and support AUD strength which increases the EUR value of Australian revenue. Customer affordability and lease structuring terms should be reassessed.
+ACTION: CFO APAC to review Australian lease pricing and customer financing terms within 48 hours, and instruct treasury to reassess AUD hedging given the rate-driven currency support.
 ===SIGNAL_END===
 
 ===SIGNAL_START===
 SIGNAL_ID: 11
-IMPACT: CRITICAL
-COUNTRY: Indonesia
-INDICATOR: PMI
-HEADLINE: Indonesia PMI surges to 54.8 in November — highest since October 2021
-READING: Indonesia's Manufacturing PMI rose to 54.8 in November 2026 from 54.0 in October, the strongest expansion since October 2021. New orders rose for the fourth consecutive month at the fastest pace in five years, with export demand also improving.
-SUPPLY_CHAIN_IMPACT: Indonesia's strong manufacturing expansion signals growing industrial demand and China+1 diversification momentum. This creates potential new sourcing or customer-base opportunities for TLD in Indonesia.
-FINANCE_FX_IMPACT: Strong Indonesian manufacturing supports IDR stability and customer capex appetite for GSE. However, the rupiah remains in a "new depreciation equilibrium" per separate reports, creating FX translation risk.
-ACTION: CFO APAC to evaluate Indonesia as a growth market for TLD's GSE leasing and sourcing; monitor IDR for FX translation impact.
+IMPACT: IMPORTANT
+COUNTRY: New Zealand
+INDICATOR: MONETARY
+HEADLINE: RBNZ pivots to hikes — OCR at 2.75% after 325bps of prior easing
+READING: The RBNZ cut the Official Cash Rate from 5.50% to 2.25% (325bps of easing), held at 2.25% in May 2026 on an unprecedented split vote requiring a casting vote, then raised to 2.75% in September 2026 with the rate at 2.75% as of 16 October 2026. The 10-year bond yield sits at 4.14% (August 2026), confirming the tightening pivot.
+SUPPLY_CHAIN_IMPACT: No direct supply chain impact; New Zealand is a small customer market for TLD with no manufacturing footprint.
+FINANCE_FX_IMPACT: The 50bps cumulative tightening from the 2.25% trough raises NZD financing costs for TLD's New Zealand customers and supports NZD, increasing the EUR value of local revenue. The pivot from easing to hiking marks a regime change for local lease pricing.
+ACTION: Regional finance team to update New Zealand customer financing models for the 2.75% OCR and monitor the next RBNZ decision for a further 25–50bps move.
 ===SIGNAL_END===
 
 ===SIGNAL_START===
 SIGNAL_ID: 12
-IMPACT: CRITICAL
-COUNTRY: Thailand
-INDICATOR: FDI
-HEADLINE: ALERT — Thailand FDI surges 124% to 129bn baht in first four months of 2026
-READING: Foreign investment in Thailand reached 129 billion baht in the first four months of 2026, an increase of 71.5 billion baht or 124% year-on-year, with 438 foreign investors granted permission. The US remained the largest foreign investor, with the Eastern Economic Corridor attracting significant capital.
-SUPPLY_CHAIN_IMPACT: Thailand's FDI surge exceeds the 15% threshold and signals strong China+1 diversification momentum. This creates potential new sourcing or customer-base opportunities for TLD in Thailand, particularly in the Eastern Economic Corridor.
-FINANCE_FX_IMPACT: Strong FDI inflows support THB stability and improve customer financing conditions for GSE leases in Thailand. TLD's Thailand entity may benefit from improved business confidence and capex appetite.
-ACTION: CFO APAC to immediately assess Thailand expansion opportunities, particularly in the Eastern Economic Corridor, and review TLD's Thailand customer pipeline within 48 hours.
+IMPACT: WATCH
+COUNTRY: New Zealand
+INDICATOR: OTHER
+HEADLINE: NZ house prices 16.2% below 2022 peak despite 325bps of easing
+READING: New Zealand house prices remain 16.2% below their early 2022 peak in nominal terms and over 30% lower in real terms, despite the RBNZ's 325bps of easing from 5.50% to 2.25%. The failure of aggressive easing to ignite housing signals impaired monetary transmission and weak household balance sheets.
+SUPPLY_CHAIN_IMPACT: No direct supply chain impact; the signal is relevant only as a credit-quality indicator for New Zealand customers.
+FINANCE_FX_IMPACT: Weak household and collateral values raise credit risk on New Zealand customer leases and may tighten local lending conditions despite lower policy rates. TLD should review counterparty credit exposure in the New Zealand book.
+ACTION: Credit team to review New Zealand lessee exposure and collateral assumptions within 30 days.
 ===SIGNAL_END===
 
 ===SIGNAL_START===
 SIGNAL_ID: 13
-IMPACT: CRITICAL
-COUNTRY: Vietnam
-INDICATOR: PMI
-HEADLINE: Vietnam PMI rises to 52.8 in May — expansion continues, export orders rebound
-READING: Vietnam's Manufacturing PMI rose to 52.8 in May 2026, with new export orders rebounding after a two-month decline. However, growth was slight due to high transportation costs and logistical issues limiting international demand.
-SUPPLY_CHAIN_IMPACT: Vietnam's continued expansion above the 52 threshold supports TLD's Vietnam sourcing and customer base. The export order rebound signals improving demand, though logistics costs remain a constraint.
-FINANCE_FX_IMPACT: Vietnam's manufacturing expansion supports VND stability and customer capex appetite. No immediate FX or financing impact, but monitor logistics costs for supply chain efficiency.
-ACTION: CFO APAC to note Vietnam's continued expansion for Q1 2027 planning; monitor logistics cost trends for supply chain impact.
-===SIGNAL_END===
-
-===SIGNAL_START===
-SIGNAL_ID: 14
-IMPACT: IMPORTANT
-COUNTRY: Vietnam
-INDICATOR: FDI
-HEADLINE: Vietnam FDI inflows strong; PMI consistently expansionary in 2026-2027 outlook
-READING: Vietnam's macro outlook for 2026-2027 shows next-generation FDI inflows and export manufacturing supply-chain recovery, with PMI consistently in expansionary territory. Domestic export manufacturers are experiencing solid order-book normalization as US and EU retail inventories rebalance.
-SUPPLY_CHAIN_IMPACT: Vietnam's strong FDI and manufacturing recovery reinforce its position as a key China+1 beneficiary, supporting TLD's Vietnam sourcing and customer base. The supply-chain recovery signals improving regional industrial health.
-FINANCE_FX_IMPACT: Strong FDI inflows support VND stability and improve customer financing conditions for TLD's Vietnam entity. The export recovery supports revenue growth potential.
-ACTION: CFO APAC to incorporate Vietnam's positive outlook into 2027 budget assumptions; monitor FDI inflows for any slowdown.
-===SIGNAL_END===
-
-===SIGNAL_START===
-SIGNAL_ID: 15
-IMPACT: CRITICAL
-COUNTRY: Philippines
-INDICATOR: PMI
-HEADLINE: ALERT — Philippines PMI at 49.1 in October, second month of contraction
-READING: The Philippines Manufacturing PMI fell to 49.1 in October 2026 from 49.6 in September, marking a second consecutive month of contraction below the 48 threshold. Output and new orders both declined, though at a slower pace.
-SUPPLY_CHAIN_IMPACT: The Philippines' contraction below 48 signals weakening industrial demand and potential supply chain disruption for TLD's Philippines operations. Customer capex appetite for GSE may soften.
-FINANCE_FX_IMPACT: The contraction, combined with peso weakness (P61.75/USD), raises FX translation risk and may tighten customer financing conditions for TLD's Philippines entity.
-ACTION: CFO APAC to immediately review TLD's Philippines exposure and customer pipeline; assess whether the contraction warrants reduced Q1 2027 revenue assumptions within 48 hours.
-===SIGNAL_END===
-
-===SIGNAL_START===
-SIGNAL_ID: 16
-IMPACT: IMPORTANT
-COUNTRY: Philippines
-INDICATOR: FX
-HEADLINE: Peso weakens to P61.75/USD, raising import costs and inflation risk
-READING: The Philippine peso hit P61.75 against the US dollar, increasing the cost of imported goods and driving inflation. A weaker peso increases local-currency value of dollar-denominated investments but raises import costs.
-SUPPLY_CHAIN_IMPACT: Peso weakness raises import costs for USD-denominated components, affecting TLD's Philippines supply chain costs. The contraction in manufacturing PMI compounds the challenge.
-FINANCE_FX_IMPACT: Peso depreciation creates FX translation risk for TLD's Philippines entity results reported in EUR. Customer financing costs for USD-denominated GSE leases will rise, potentially dampening demand.
-ACTION: Treasury to assess PHP hedging needs for TLD's Philippines entity and review customer financing terms; monitor peso for further depreciation beyond P62/USD.
-===SIGNAL_END===
-
-===SIGNAL_START===
-SIGNAL_ID: 17
-IMPACT: WATCH
-COUNTRY: Hong Kong
-INDICATOR: REFORM
-HEADLINE: Hong Kong investment climate stable; free port status maintained
-READING: The US State Department's 2026 Investment Climate Statement notes Hong Kong is a free port without foreign trade zones, with modern infrastructure as a regional trade, finance, and services center. Hong Kong and mainland China have a Free Trade Agreement Transshipment Facilitation arrangement.
-SUPPLY_CHAIN_IMPACT: Hong Kong's stable investment climate and free port status support TLD's Hong Kong entity operations and regional trade flows. No disruption to supply chain or sourcing.
-FINANCE_FX_IMPACT: Hong Kong's stable regulatory environment supports TLD's Hong Kong treasury and financing operations. No immediate FX or financing impact.
-ACTION: No immediate action; continue monitoring Hong Kong regulatory developments for any changes to free port or trade facilitation status.
-===SIGNAL_END===
-
-===SIGNAL_START===
-SIGNAL_ID: 18
-IMPACT: WATCH
-COUNTRY: Hong Kong
-INDICATOR: FX
-HEADLINE: HKD stable at 7.8370-7.8481/USD; AI-driven capital flows noted
-READING: Hong Kong's currency board reported stable HKD trading between 7.8370 and 7.8481 per US dollar from June to October 2026, with no convertibility triggers. The board noted AI investment booms boosting regional trade but warned of risks from global rate hikes and trade uncertainty.
-SUPPLY_CHAIN_IMPACT: No direct supply chain impact.
-FINANCE_FX_IMPACT: HKD stability supports TLD's Hong Kong entity financing and treasury operations. The warning on global rate hikes and trade uncertainty warrants monitoring for potential FX volatility.
-ACTION: Treasury to monitor HKD stability and global rate hike risks; no immediate action required.
-===SIGNAL_END===
-
-===SIGNAL_START===
-SIGNAL_ID: 19
-IMPACT: IMPORTANT
+IMPACT: INFO
 COUNTRY: Taiwan
-INDICATOR: PMI
-HEADLINE: Taiwan PMI surges to 56.7 in September — strongest in five years
-READING: Taiwan's Manufacturing PMI rose to 56.7 in September 2026 from 54.7 in August, the strongest reading since August 2021. Output and new orders expanded at their fastest rates in over five years, driven by AI-related products and strong export orders.
-SUPPLY_CHAIN_IMPACT: Taiwan's strong manufacturing expansion signals robust regional industrial demand, particularly in AI-related products. This supports TLD's Taiwan supplier and customer base.
-FINANCE_FX_IMPACT: Strong Taiwanese exports support TWD stability and customer capex appetite. However, foreign capital outflows ahead of the Fed decision have pressured the TWD.
-ACTION: CFO APAC to note Taiwan's strong industrial momentum for Q1 2027 planning; monitor TWD for FX translation impact.
-===SIGNAL_END===
-
-===SIGNAL_START===
-SIGNAL_ID: 20
-IMPACT: CRITICAL
-COUNTRY: Taiwan
-INDICATOR: FX
-HEADLINE: ALERT — TWD breaks past 33/USD as foreign capital outflows accelerate
-READING: On December 9, 2026, Taiwan's stock market slumped on near-year-low volume while the New Taiwan dollar broke past the key 33-per-dollar threshold. A massive wave of foreign capital outflows tied to global anxiety over the Fed's upcoming rate decision is driving the pressure.
-SUPPLY_CHAIN_IMPACT: TWD depreciation makes Taiwanese exports more competitive, potentially benefiting TLD's Taiwan customer base. However, it raises import costs for USD-denominated components.
-FINANCE_FX_IMPACT: The TWD breach of 33/USD exceeds the 3% threshold, creating significant FX translation risk for TLD's Taiwan entity results reported in EUR. Customer financing costs for USD-denominated GSE leases will rise.
-ACTION: CFO APAC to immediately review TWD exposure hedging for TLD's Taiwan entity and assess customer financing impact within 48 hours.
-===SIGNAL_END===
-
-===SIGNAL_START===
-SIGNAL_ID: 21
-IMPACT: WATCH
-COUNTRY: Singapore
-INDICATOR: PMI
-HEADLINE: Singapore PMI edges up to 51.5 in August — 13th month of expansion
-READING: Singapore's Manufacturing PMI edged up to 51.5 in August from 51.4 in July, extending expansion to a 13th month. New orders rose to 52.0 from 51.9, while new export orders also improved. MAS forecasters lifted 2026 growth and policy tightening odds.
-SUPPLY_CHAIN_IMPACT: Singapore's sustained expansion supports TLD's Singapore entity and regional supply chain. The uptick in new orders signals healthy industrial demand.
-FINANCE_FX_IMPACT: Singapore's expansion and MAS policy tightening odds suggest potential SGD strength, which could affect TLD's Singapore entity cost base. No immediate FX impact.
-ACTION: Treasury to monitor MAS policy tightening signals and SGD movements; no immediate action required.
-===SIGNAL_END===
-
-===SIGNAL_START===
-SIGNAL_ID: 22
-IMPACT: IMPORTANT
-COUNTRY: Malaysia
-INDICATOR: PMI
-HEADLINE: Malaysia PMI rises to 51 in October — strongest in six months
-READING: Malaysia's Manufacturing PMI increased to 51 in October 2026 from 49.9 in September, which marked the first contraction in four months. Output and new orders returned to growth, with new orders among the fastest in four-and-a-half years.
-SUPPLY_CHAIN_IMPACT: Malaysia's return to expansion supports TLD's Malaysia sourcing and customer base. The strong new order growth signals improving industrial demand.
-FINANCE_FX_IMPACT: Malaysia's expansion supports MYR stability and customer capex appetite for GSE. No immediate FX or financing impact.
-ACTION: CFO APAC to note Malaysia's recovery for Q1 2027 planning; monitor PMI for sustainability above 50.
-===SIGNAL_END===
-
-===SIGNAL_START===
-SIGNAL_ID: 23
-IMPACT: WATCH
-COUNTRY: Australia
-INDICATOR: MONETARY
-HEADLINE: RBA raises cash rate 25bps to 3.85% — first hike since November 2023
-READING: The Reserve Bank of Australia unanimously raised the cash rate by 25bps to 3.85% at its first policy meeting of 2026, the first rate hike since November 2023, underscoring renewed cost pressures.
-SUPPLY_CHAIN_IMPACT: No direct supply chain impact.
-FINANCE_FX_IMPACT: The RBA's 25bp hike raises AUD-denominated financing costs for TLD's Australia entity and customers. The hike is below the 50bp threshold but signals a tightening cycle that could continue.
-ACTION: Treasury to review AUD-denominated debt exposure for TLD's Australia entity and assess customer financing impact; monitor RBA for further hikes.
-===SIGNAL_END===
-
-===SIGNAL_START===
-SIGNAL_ID: 24
-IMPACT: WATCH
-COUNTRY: New Zealand
-INDICATOR: MONETARY
-HEADLINE: RBNZ holds rate at 3.25% after six consecutive cuts
-READING: The RBNZ kept its interest rate steady at 3.25% as expected, with headline inflation expected to remain in the band and return to around 2% by early 2026. Spare productive capacity and declining domestic inflation pressures support the hold.
-SUPPLY_CHAIN_IMPACT: No direct supply chain impact.
-FINANCE_FX_IMPACT: Stable NZD rates at 3.25% provide predictable financing costs for TLD's New Zealand operations. No immediate FX or financing impact.
-ACTION: No immediate action; monitor RBNZ for any rate changes.
-===SIGNAL_END===
-
-===SIGNAL_START===
-SIGNAL_ID: 25
-IMPACT: IMPORTANT
-COUNTRY: Regional
-INDICATOR: SUPPLY_CHAIN
-HEADLINE: China+1 pivot accelerates — US imports from Vietnam up 42.2%, Thailand up 45%
-READING: 2026 supply chain data shows US imports from Vietnam surged 42.2% and Thailand 45.0% in 2025, while imports from China fell nearly 30%. Q1 2026 data confirms the multi-origin sourcing trend is now the standard.
-SUPPLY_CHAIN_IMPACT: The China+1 pivot creates significant opportunities for TLD's APAC supply chain diversification, with Vietnam and Thailand emerging as key manufacturing hubs. TLD should evaluate sourcing and customer-base expansion in these markets.
-FINANCE_FX_IMPACT: The shift supports FDI inflows and currency stability in Vietnam and Thailand, improving customer financing conditions for GSE leases in these markets.
-ACTION: CFO APAC to review TLD's APAC supply chain footprint and assess expansion opportunities in Vietnam and Thailand within the next week.
-===SIGNAL_END===
-
-===SIGNAL_START===
-SIGNAL_ID: 26
-IMPACT: WATCH
-COUNTRY: Regional
-INDICATOR: TRADE
-HEADLINE: CPTPP and RCEP dialogue deepens Indo-Pacific trade architecture
-READING: In May 2026, a dialogue between RCEP and CPTPP members took place in Suzhou, China, on the margins of the 32nd APEC Ministers Meeting. The Indo-Pacific trade architecture is defined by two mega-platforms and expanding bilateral networks.
-SUPPLY_CHAIN_IMPACT: Deepening CPTPP and RCEP cooperation could ease cross-border operations and customs costs for TLD's regional supply chain. The dialogue signals potential trade facilitation benefits.
-FINANCE_FX_IMPACT: No immediate FX or financing impact. Longer-term, trade facilitation could reduce operational costs for TLD's APAC entities.
-ACTION: No immediate action; monitor CPTPP and RCEP developments for specific trade facilitation provisions relevant to TLD.
-===SIGNAL_END===
-
-===SIGNAL_START===
-SIGNAL_ID: 27
-IMPACT: WATCH
-COUNTRY: Regional
-INDICATOR: TRADE
-HEADLINE: Indo-Pacific trade architecture multipolar — CPTPP survives, RCEP scales, EU bilateral deepens
-READING: The Indo-Pacific in 2026 is defined by two mega-platforms (CPTPP and RCEP) and an expanding set of deep bilateral agreements, while the US shifts its trade tools. The regulatory landscape is increasingly multipolar.
-SUPPLY_CHAIN_IMPACT: The multipolar trade architecture creates both opportunities and complexity for TLD's regional supply chain, requiring careful navigation of different trade rules and standards.
-FINANCE_FX_IMPACT: No immediate FX or financing impact. Longer-term, trade architecture shifts could affect cross-border investment and financing flows.
-ACTION: No immediate action; monitor trade architecture developments for impact on TLD's regional operations.
-===SIGNAL_END===
-
-===SIGNAL_START===
-SIGNAL_ID: 28
-IMPACT: CRITICAL
-COUNTRY: Indonesia
-INDICATOR: FX
-HEADLINE: ALERT — Rupiah slides into 'new depreciation equilibrium' as external pressures mount
-READING: The Indonesian rupiah's trajectory throughout 2026 suggests policy interventions have had limited success in anchoring the currency, with the rupiah sliding into a "new depreciation equilibrium" amid external pressures. Currency swaps may be used to manage pressure.
-SUPPLY_CHAIN_IMPACT: Rupiah depreciation raises import costs for USD-denominated components, affecting TLD's Indonesia supply chain costs. However, it makes Indonesian exports more competitive.
-FINANCE_FX_IMPACT: The rupiah's depreciation exceeds the 3% threshold, creating significant FX translation risk for TLD's Indonesia entity results reported in EUR. Customer financing costs for USD-denominated GSE leases will rise.
-ACTION: CFO APAC to immediately review IDR exposure hedging for TLD's Indonesia entity and assess customer financing impact within 48 hours.
-===SIGNAL_END===
-
-===SIGNAL_START===
-SIGNAL_ID: 29
-IMPACT: WATCH
-COUNTRY: Sri Lanka
-INDICATOR: TRADE
-HEADLINE: Sri Lanka current account surplus after 38 years; depreciation threat looms
-READING: Sri Lanka's budget current account is in surplus after 38 years, but the central bank has depreciated the rupee by printing money through buy-sell swaps and heavy dollar purchases. Depreciation threat looms despite the surplus.
-SUPPLY_CHAIN_IMPACT: No direct supply chain impact for TLD's primary APAC markets, but Sri Lanka's currency instability could affect regional trade flows.
-FINANCE_FX_IMPACT: Sri Lanka's rupee depreciation and central bank intervention create FX risk for any TLD exposure in Sri Lanka. The current account surplus is a positive signal but currency management remains a concern.
-ACTION: Treasury to monitor Sri Lanka for any TLD exposure; no immediate action required given limited exposure.
+INDICATOR: OTHER
+HEADLINE: Kwong Lung forecasts 10% growth this quarter on functional apparel demand
+READING: Taiwanese functional apparel, home textiles and down and feather products maker Kwong Lung Enterprise forecasts 10% growth this quarter. The company is a consumer-goods exporter rather than a TLD-relevant industrial customer.
+SUPPLY_CHAIN_IMPACT: No direct supply chain impact; Kwong Lung operates in consumer textiles, outside TLD's GSE component and equipment sourcing base.
+FINANCE_FX_IMPACT: No direct FX or financing impact on TLD; noted only as a marginal positive read on Taiwanese export momentum.
+ACTION: No action required; retain as background context on Taiwan export sentiment.
 ===SIGNAL_END===
 
 ===SUMMARY_START===
-EXECUTIVE_SUMMARY: The APAC ex-China region shows a bifurcated picture: strong manufacturing expansion in India (PMI 55.7), Indonesia (54.8), Taiwan (56.7), South Korea, and Vietnam (52.8), contrasted with contraction in the Philippines (PMI 49.1, second month below 48) and currency stress across India (rupee at record 95/USD), Indonesia (rupiah in "new depreciation equilibrium"), and Taiwan (TWD past 33/USD). Thailand's FDI surged 124% to 129bn baht in the first four months of 2026, and the China+1 pivot is accelerating with US imports from Vietnam up 42.2% and Thailand up 45%. The Fed's 25bp cut and a top official's signal of 2027 tightening create global rate uncertainty, while the RBA raised rates 25bps to 3.85% and the Bank of Korea held at 2.50%. Net impact on TLD APAC operations is mixed: strong industrial demand in key markets supports GSE leasing and sourcing, but currency depreciation in India, Indonesia, Taiwan, and the Philippines creates FX translation risk and raises customer financing costs. Priority actions are immediate FX hedging reviews for India, Indonesia, Taiwan, and the Philippines entities, and assessment of Thailand and Vietnam expansion opportunities.
-COMPETITIVENESS_OUTLOOK: The region's manufacturing competitiveness is strengthening in India, Indonesia, Taiwan, South Korea, and Vietnam, supported by China+1 diversification and strong PMI readings, while the Philippines faces contraction. Currency depreciation in India, Indonesia, Taiwan, and the Philippines makes their exports more competitive but raises import costs for USD-denominated components, creating a mixed cost-base outlook for TLD's regional entities over the next 30-90 days.
-FINANCING_OUTLOOK: Regional financing conditions are tightening modestly: the RBA's 25bp hike to 3.85% and the Fed's signal of 2027 tightening raise AUD and USD financing costs, while the Bank of Korea's hold at 2.50% and RBNZ's hold at 3.25% provide stability. Currency depreciation in India, Indonesia, Taiwan, and the Philippines will raise customer financing costs for USD-denominated GSE leases, potentially dampening demand in those markets over the next 90-180 days.
-WATCH_1: Philippines Manufacturing PMI — if it falls below 48 for a third consecutive month, escalate to CRITICAL and review TLD Philippines exposure.
-WATCH_2: Indian rupee — if it breaches 96/USD, escalate FX hedging and customer financing review for TLD India entity.
-WATCH_3: Taiwan dollar — if it weakens past 33.5/USD, escalate FX translation risk assessment for TLD Taiwan entity.
-MAIN_RISK: Synchronized currency depreciation across India, Indonesia, Taiwan, and the Philippines creates FX translation losses on EUR-reported results and raises customer financing costs, potentially dampening GSE lease demand in these markets.
-MAIN_OPPORTUNITY: Thailand's 124% FDI surge and the accelerating China+1 pivot (Vietnam imports up 42.2%, Thailand up 45%) create significant expansion opportunities for TLD's sourcing and customer base in these markets.
+EXECUTIVE_SUMMARY: The APAC ex-China macro picture is bifurcated: India's manufacturing PMI at 55.7 and Malaysia's return to 51.0 confirm a strengthening South and Southeast Asian industrial cycle, while Australia's RBA hike to 3.85% and New Zealand's pivot to 2.75% mark a tightening turn in Oceania that breaks with global easing. Indonesia attracted USD 8.5bn of foreign capital in Q2 2026 (portfolio-heavy, SBN-concentrated) and Thailand is targeting THB 900bn–1trn (USD 27.5–30.5bn) of realised FDI in 2026, both supportive of regional currency stability. The most acute financial risk is Hong Kong, where HK$249bn of Aggregate Balance swings in six weeks and the first-ever Exchange Fund withdrawal for fiscal purposes are transmitting directly into HKD funding costs. Net impact on TLD APAC is positive on the demand and sourcing side but negative on financing costs in Australia, New Zealand and Hong Kong. Priority actions are the Hong Kong liquidity stress test, the Australian lease repricing review, and the India market entry and supplier qualification review.
+COMPETITIVENESS_OUTLOOK: India and Malaysia are improving as sourcing and customer markets, with India's 55.7 PMI and rising FDI (1.03% of GDP from 0.72%) supporting a China+1 diversification case, while CLMV trade above USD 1trn reinforces Vietnam's corridor role. Taiwan's TWD at 32.8 per USD is within tolerance but a break above 33.5 would raise component costs. Australia and New Zealand face a higher cost base as their central banks tighten.
+FINANCING_OUTLOOK: Regional financing conditions are diverging: Australia (3.85%) and New Zealand (2.75%, rising) face higher customer financing costs over the next 90–180 days, while India, Indonesia and Thailand see improving risk premia and cheaper local funding. Hong Kong HKD funding costs are the key near-term volatility point and require contingency liquidity planning.
+WATCH_1: Hong Kong Aggregate Balance and HKD funding costs — escalate if HKD rates widen more than 100bps versus USD within 30 days.
+WATCH_2: India Manufacturing PMI — escalate if it falls below 52 or rises above 58, confirming or reversing the current 55.7 expansion.
+WATCH_3: Malaysia Manufacturing PMI — escalate to IMPORTANT if it prints above 52 for a second consecutive month.
+MAIN_RISK: Hong Kong HKD peg stress from HK$249bn Aggregate Balance swings and the first Exchange Fund fiscal withdrawal could raise TLD's regional treasury funding costs and disrupt intercompany liquidity.
+MAIN_OPPORTUNITY: India's 55.7 PMI and 43% rise in FDI net inflows, combined with Thailand's THB 900bn–1trn FDI push, create a concrete window to expand TLD's China+1 sourcing and customer footprint in South and Southeast Asia.
 ===SUMMARY_END===
