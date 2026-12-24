@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>APAC Economic Watch (ex-China) — December 24, 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --ink:#0f172a;--ink-2:#334155;--ink-3:#64748b;--ink-4:#94a3b8;
+  --surface:#fff;--surface-1:#f8fafc;--border:#e2e8f0;
+  --radius:8px;--radius-lg:12px;
+}
+body{font-family:'Inter',-apple-system,sans-serif;background:#f0f2f5;
+      color:var(--ink);line-height:1.6;padding:32px 16px 64px}
+.wrapper{max-width:960px;margin:0 auto}
+
+/* MASTHEAD */
+.masthead{background:var(--ink);border-radius:var(--radius-lg) var(--radius-lg) 0 0;padding:28px 36px 24px}
+.masthead-eyebrow{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.12em;
+                   text-transform:uppercase;color:#64748b;margin-bottom:8px}
+.masthead-title{font-size:22px;font-weight:600;letter-spacing:-.02em;color:#fff;margin-bottom:4px}
+.masthead-subtitle{font-size:13px;color:#475569;margin-bottom:12px}
+.masthead-meta{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.meta-item{font-size:13px;color:#94a3b8;display:flex;align-items:center;gap:6px}
+.meta-item strong{color:#e2e8f0;font-weight:500}
+.masthead-counters{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;
+                    padding-top:16px;border-top:1px solid #1e293b}
+.counter-pill{font-size:11px;font-weight:500;padding:3px 10px;border-radius:20px;letter-spacing:.02em}
+
+/* CARD BODY */
+.card-body{background:var(--surface);border:1px solid var(--border);border-top:none;
+            border-radius:0 0 var(--radius-lg) var(--radius-lg);padding:36px}
+.section-header{display:flex;align-items:center;gap:10px;margin-bottom:20px;
+                 padding-bottom:12px;border-bottom:1px solid var(--border)}
+.section-header h2{font-size:13px;font-weight:600;text-transform:uppercase;
+                    letter-spacing:.08em;color:var(--ink-3)}
+.section-divider{margin:36px 0;border:none;border-top:1px solid var(--border)}
+
+/* EXEC SUMMARY */
+.exec-panel{background:var(--ink);border-radius:var(--radius-lg);padding:24px 28px;
+             margin-bottom:24px;color:#e2e8f0;font-size:15px;line-height:1.75}
+.exec-panel-label{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;
+                   text-transform:uppercase;color:#475569;margin-bottom:10px}
+.exec-panel p{margin:0}
+
+/* OUTLOOK PANELS */
+.outlook-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:24px}
+.outlook-card{border-radius:var(--radius);padding:16px 18px;border:1px solid}
+.outlook-card.margins{background:#f0fdf4;border-color:#bbf7d0}
+.outlook-card.demand{background:#eff6ff;border-color:#bfdbfe}
+.outlook-label{font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;
+                margin-bottom:8px}
+.outlook-card.margins .outlook-label{color:#166534}
+.outlook-card.demand .outlook-label{color:#1e40af}
+.outlook-text{font-size:13px;line-height:1.6}
+.outlook-card.margins .outlook-text{color:#14532d}
+.outlook-card.demand .outlook-text{color:#1e3a8a}
+.outlook-text p{margin:0}
+
+/* SIGNAL CARDS */
+.signal-card{border:1px solid var(--border);border-radius:var(--radius-lg);
+              margin-bottom:16px;overflow:hidden;transition:box-shadow .15s}
+.signal-card:hover{box-shadow:0 4px 12px rgba(0,0,0,.06)}
+.signal-card-header{padding:14px 20px;background:var(--surface-1);
+                     display:flex;align-items:flex-start;gap:10px;flex-wrap:wrap}
+.signal-badge{font-size:11px;font-weight:600;padding:3px 9px;border-radius:20px;
+               white-space:nowrap;letter-spacing:.03em;margin-top:2px;flex-shrink:0}
+.indicator-tag{font-size:11px;font-weight:500;color:var(--ink-3);
+                background:#f1f5f9;padding:3px 8px;border-radius:6px;
+                white-space:nowrap;margin-top:2px;flex-shrink:0}
+.country-tag{font-size:11px;font-weight:600;color:#1e40af;
+             background:#eff6ff;padding:3px 8px;border-radius:6px;
+             white-space:nowrap;margin-top:2px;flex-shrink:0}
+.signal-headline{font-size:15px;font-weight:600;color:var(--ink);line-height:1.4;flex:1}
+.signal-headline p{margin:0}
+.signal-body{padding:20px;display:grid;gap:14px}
+.signal-section-label{font-size:10px;font-weight:600;text-transform:uppercase;
+                        letter-spacing:.1em;color:var(--ink-4);margin-bottom:4px}
+.signal-section-text{font-size:14px;color:var(--ink-2);line-height:1.65}
+.signal-section-text p{margin:0}
+.signal-action .signal-section-text{color:var(--ink);font-weight:500}
+.signal-source{padding-top:10px;border-top:1px dashed var(--border);font-size:12px;
+                color:var(--ink-4);display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+.source-label{font-weight:600;text-transform:uppercase;letter-spacing:.06em;
+               font-size:10px;color:var(--ink-4);margin-right:4px}
+.signal-source a{color:#2563eb;text-decoration:none;font-weight:500}
+.signal-source a:hover{text-decoration:underline}
+.source-name{color:var(--ink-4)}
+
+/* WATCH / RISK / OPP */
+.watch-panel{background:#fffbeb;border:1px solid #fde68a;border-radius:var(--radius-lg);
+              padding:18px 22px;margin-bottom:12px}
+.watch-panel-label{font-size:11px;font-weight:600;text-transform:uppercase;
+                    letter-spacing:.08em;color:#92400e;margin-bottom:10px}
+.watch-panel ol{padding-left:20px;display:grid;gap:6px}
+.watch-panel li{font-size:14px;color:#78350f;line-height:1.5}
+.watch-panel li p{margin:0}
+.risk-panel{background:#fef2f2;border:1px solid #fecaca;border-radius:var(--radius-lg);
+             padding:16px 22px;margin-bottom:12px}
+.risk-panel-label{font-size:11px;font-weight:600;text-transform:uppercase;
+                   letter-spacing:.08em;color:#991b1b;margin-bottom:6px}
+.risk-panel-text{font-size:14px;color:#7f1d1d;font-weight:500;line-height:1.6}
+.risk-panel-text p{margin:0}
+.opp-panel{background:#f0fdf4;border:1px solid #bbf7d0;border-radius:var(--radius-lg);
+            padding:16px 22px}
+.opp-panel-label{font-size:11px;font-weight:600;text-transform:uppercase;
+                  letter-spacing:.08em;color:#166534;margin-bottom:6px}
+.opp-panel-text{font-size:14px;color:#14532d;font-weight:500;line-height:1.6}
+.opp-panel-text p{margin:0}
+
+/* SOURCES */
+.sources-panel{background:var(--surface-1);border:1px solid var(--border);
+                border-radius:var(--radius);padding:14px 18px;margin-top:32px}
+.sources-panel-label{font-size:10px;font-weight:600;text-transform:uppercase;
+                       letter-spacing:.1em;color:var(--ink-4);margin-bottom:8px}
+.sources-panel ul{list-style:none;display:flex;flex-wrap:wrap;gap:4px 0;
+                   column-gap:24px;columns:2}
+.sources-panel li{font-size:12px;color:var(--ink-3);break-inside:avoid}
+.sources-panel li::before{content:"·";margin-right:6px;color:var(--ink-4)}
+
+/* FOOTER */
+.page-footer{text-align:center;font-size:11px;color:var(--ink-4);margin-top:24px;
+              font-family:'IBM Plex Mono',monospace;letter-spacing:.04em}
+
+@media(max-width:640px){
+  body{padding:12px 8px 48px}
+  .masthead,.card-body{padding:20px 16px}
+  .outlook-grid{grid-template-columns:1fr}
+  .sources-panel ul{columns:1}
+}
+</style>
+</head>
+<body>
+<div class="wrapper">
+
+<div class="masthead">
+  <div class="masthead-eyebrow">TLD Group · Alvest · CFO APAC Intelligence</div>
+  <div class="masthead-title">APAC Economic Watch (ex-Mainland China)</div>
+  <div class="masthead-subtitle">Manufacturing PMI · FDI &amp; supply chain · FX &amp; financing · Trade &amp; reform · Compliance</div>
+  <div class="masthead-meta">
+    <div class="meta-item"><span>Date</span><strong>December 24, 2026</strong></div>
+    <div class="meta-item"><span>Generated</span><strong>12:50</strong></div>
+    <div class="meta-item"><span>Articles analyzed</span><strong>8</strong></div>
+    <div class="meta-item"><span>Signals</span><strong>8</strong></div>
+  </div>
+  <div class="masthead-counters"><span class="counter-pill" style="background:#fef2f2;color:#991b1b;border:1px solid #fecaca;">2 Critical</span><span class="counter-pill" style="background:#fffbeb;color:#92400e;border:1px solid #fde68a;">2 Important</span><span class="counter-pill" style="background:#f0f9ff;color:#0c4a6e;border:1px solid #bae6fd;">3 Watch</span><span class="counter-pill" style="background:#f9fafb;color:#374151;border:1px solid #e5e7eb;">1 Info</span></div>
+</div>
+
+<div class="card-body">
+
+  
+
+  <div class="exec-panel"><div class="exec-panel-label">Executive summary</div>The APAC ex-Mainland China macroeconomic picture on 24 December 2026 is characterized by strong industrial momentum in India (Manufacturing PMI 56.5, FDI net inflows rising to 1.03% of GDP from 0.72%) and Taiwan (industrial production up 29.4% YoY, full-year manufacturing growth at least 23.1%), both well above expansion thresholds and reinforcing the China+1 diversification thesis. Japan's government has published an ambitious FDI promotion program targeting a JPY 120 trillion FDI balance by 2030, signaling active policy support for inbound investment. Against this, the Philippines faces rising corporate credit stress as Vista Land seeks emergency financing to avert a bond default amid a sluggish property market, and Taiwan faces trade-rule scrutiny from Mexico over server transshipment. Net impact on TLD APAC operations is positive on the growth and sourcing side, with India and Taiwan as priority China+1 markets, offset by elevated counterparty credit risk in the Philippines. Priority actions are to flag India and Taiwan as growth markets within 48 hours, review Philippine customer credit exposures within one week, and assess Japan FDI incentives within two weeks.</div>
+
+  <div class="outlook-grid">
+    <div class="outlook-card margins">
+      <div class="outlook-label">🌏 Regional competitiveness outlook (30-90 days)</div>
+      <div class="outlook-text">TLD's regional cost base and competitiveness outlook for the next 30-90 days is favorable, supported by strong Indian and Taiwanese industrial momentum, rising FDI inflows, and Japan's active investment promotion. The main offset is Philippine corporate credit stress, which raises counterparty risk in that market but does not materially affect TLD's regional cost base.</div>
+    </div>
+    <div class="outlook-card demand">
+      <div class="outlook-label">🏦 Financing / credit outlook (90-180 days)</div>
+      <div class="outlook-text">Regional financing conditions for the next 90-180 days are broadly supportive, with strong Indian and Taiwanese industrial activity improving local customer creditworthiness and lending appetite. Philippine corporate credit stress warrants tighter receivables monitoring, while Japan's FDI promotion program may improve access to local financing and incentives for TLD's Japanese entity.</div>
+    </div>
+  </div>
+
+  <div class="section-header"><h2>Signals</h2></div>
+  
+<div class="signal-card impact-important">
+  <div class="signal-card-header" style="border-left:4px solid #d97706;">
+    <span class="signal-badge"
+          style="background:#fffbeb;color:#92400e;border:1px solid #fde68a;">
+      Important
+    </span>
+    <span class="indicator-tag">📌 OTHER</span>
+    <span class="country-tag">Philippines</span>
+    <h3 class="signal-headline">Philippine builder Vista Land seeks loan to avert bond default</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">Vista Land, a major Philippine property developer, is seeking emergency financing to avoid defaulting on its bonds as sales slump in a sluggish property market. This signals rising corporate credit stress in the Philippine real estate sector and tightening domestic liquidity conditions for leveraged borrowers.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Supply chain impact</div>
+      <div class="signal-section-text">No direct supply chain impact, though prolonged Philippine property-sector stress could dampen domestic construction and industrial equipment demand, indirectly affecting TLD's Philippine customer base.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Financing / FX impact</div>
+      <div class="signal-section-text">Corporate credit stress in the Philippines raises counterparty risk for TLD's Philippine entity and its local customers financing GSE leases or purchases. Expect tighter local lending standards and higher risk premia on PHP-denominated credit, which could slow customer financing approvals and increase receivables risk.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Regional finance team to review Philippine customer credit exposures and receivables aging within one week, and stress-test PHP-denominated lease receivables against a tighter domestic credit environment.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://www.businesstimes.com.sg/international/asean/philippine-builder-vista-land-seeks-loan-avert-bond-default" target="_blank" rel="noopener">Philippine builder Vista Land seeks loan to avert bond default</a><span class="source-name"> — The Business Times (Singapore)</span></div>
+  </div>
+</div>
+<div class="signal-card impact-critical">
+  <div class="signal-card-header" style="border-left:4px solid #dc2626;">
+    <span class="signal-badge"
+          style="background:#fef2f2;color:#991b1b;border:1px solid #fecaca;">
+      Critical
+    </span>
+    <span class="indicator-tag">📊 PMI</span>
+    <span class="country-tag">Taiwan</span>
+    <h3 class="signal-headline">ALERT — Taiwan industrial production surges 29.4% YoY, full-year manufacturing growth at least 23.1%</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">Taiwan's industrial production jumped 29.4% year-on-year, with full-year manufacturing output expected to grow at least 23.1%, far exceeding the PMI &gt;52 expansion threshold. This reflects robust semiconductor and electronics-driven manufacturing momentum, signaling strong regional industrial health and elevated capex appetite.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Supply chain impact</div>
+      <div class="signal-section-text">Strong Taiwanese manufacturing expansion signals robust regional supplier and customer capex appetite, supporting demand for industrial equipment and components. TLD should assess whether Taiwanese industrial customers represent an under-served segment for GSE-related manufacturing or leasing opportunities outside Mainland China.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Financing / FX impact</div>
+      <div class="signal-section-text">Strong Taiwanese export momentum supports TWD stability and reduces translation risk on TLD's Taiwan entity results reported in EUR. Elevated industrial activity also improves local customer creditworthiness and financing capacity for equipment purchases.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">CFO APAC to flag Taiwan as a priority growth market within 48 hours and instruct regional commercial finance to quantify Taiwanese industrial customer pipeline and TWD exposure.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://www.taipeitimes.com/News/biz/archives/2026/12/24/2003869987" target="_blank" rel="noopener">Industrial production increases 29.4%2026-12-24ROBUST PERFORMANCE:Manufacturing output for the whole year is expected to grow at least 23.1 percent, m</a><span class="source-name"> — Taipei Times — Business</span></div>
+  </div>
+</div>
+<div class="signal-card impact-watch">
+  <div class="signal-card-header" style="border-left:4px solid #0369a1;">
+    <span class="signal-badge"
+          style="background:#f0f9ff;color:#0c4a6e;border:1px solid #bae6fd;">
+      Watch
+    </span>
+    <span class="indicator-tag">📌 OTHER</span>
+    <span class="country-tag">Taiwan</span>
+    <h3 class="signal-headline">S&amp;P downgrades Nvidia one notch over Huang scandal</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">S&amp;P Global downgraded US chip giant Nvidia by one notch amid a scandal involving its CEO, introducing a credit-quality signal into the global semiconductor supply chain. While Nvidia is a US entity, the downgrade has direct implications for Taiwan's semiconductor ecosystem, which is deeply integrated with Nvidia's supply chain.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Supply chain impact</div>
+      <div class="signal-section-text">A Nvidia credit downgrade could ripple through Taiwan's semiconductor supplier base, potentially affecting order visibility and capex plans for Taiwanese electronics manufacturers. TLD should monitor whether this creates volatility in Taiwanese industrial customer demand or supplier reliability.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Financing / FX impact</div>
+      <div class="signal-section-text">Semiconductor-sector credit stress could weigh on TWD sentiment and Taiwanese equity markets, with potential knock-on effects on local financing conditions. No immediate direct FX impact on TLD's Taiwan entity, but monitor TWD volatility.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Regional finance team to monitor TWD and Taiwanese semiconductor-sector credit spreads over the next two weeks, and flag any material deterioration in Taiwanese customer payment behavior.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://www.taipeitimes.com/News/biz/archives/2026/12/24/2003869991" target="_blank" rel="noopener">S&amp;P downgrades Nvidia rating over Huang scandal2026-12-24Credit rating agency S&amp;P Global on Tuesday downgraded US chip giant Nvidia Corp by one notch </a><span class="source-name"> — Taipei Times — Business</span></div>
+  </div>
+</div>
+<div class="signal-card impact-watch">
+  <div class="signal-card-header" style="border-left:4px solid #0369a1;">
+    <span class="signal-badge"
+          style="background:#f0f9ff;color:#0c4a6e;border:1px solid #bae6fd;">
+      Watch
+    </span>
+    <span class="indicator-tag">🌐 TRADE</span>
+    <span class="country-tag">Taiwan</span>
+    <h3 class="signal-headline">Mexico moves to curb Taiwan server transshipment inflating US trade surplus</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">Mexico has approached Taiwanese officials and manufacturers to prevent Taiwan-origin servers routed through Mexico from inflating Mexico's US trade surplus. This reflects growing trade-rule scrutiny and potential reclassification or tariff exposure for Taiwan-origin goods transiting third countries.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Supply chain impact</div>
+      <div class="signal-section-text">TLD's regional supply chain should assess whether any Taiwan-sourced components or equipment transiting Mexico face reclassification or tariff risk. This signals broader trade-compliance complexity for Taiwan-origin goods in North American supply chains, relevant to TLD's global sourcing and logistics routing.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Financing / FX impact</div>
+      <div class="signal-section-text">No direct FX impact, but trade-rule tightening could increase customs and compliance costs for Taiwan-origin equipment flows, affecting landed costs for TLD's regional entities sourcing from Taiwan.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Supply chain and trade compliance team to review any Taiwan-origin component flows transiting third countries for tariff or reclassification exposure within two weeks.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://www.taipeitimes.com/News/biz/archives/2026/12/24/2003869993" target="_blank" rel="noopener">Mexico aims to keep Taiwan servers from inflating its US trade surplus2026-12-24Mexico has approached Taiwanese officials and manufacturers with a pro</a><span class="source-name"> — Taipei Times — Business</span></div>
+  </div>
+</div>
+<div class="signal-card impact-important">
+  <div class="signal-card-header" style="border-left:4px solid #d97706;">
+    <span class="signal-badge"
+          style="background:#fffbeb;color:#92400e;border:1px solid #fde68a;">
+      Important
+    </span>
+    <span class="indicator-tag">🌍 FDI</span>
+    <span class="country-tag">Japan</span>
+    <h3 class="signal-headline">Japan targets FDI balance of JPY 120 trillion by 2030, JPY 150 trillion early 2030s</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">Japan's government has published its 2026 Program for Promotion of Foreign Direct Investment, targeting an FDI balance of JPY 120 trillion by 2030 and JPY 150 trillion in the early 2030s. The program emphasizes investments contributing to a strong Japanese economy and revitalizing regional economies, signaling active policy support for inbound FDI.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Supply chain impact</div>
+      <div class="signal-section-text">Japan's FDI promotion program could create opportunities for TLD to expand its Japanese manufacturing or leasing footprint, particularly in regional economies where the government is actively courting foreign investment. TLD should assess whether Japanese regional incentives or special investment zones offer incorporation or JV structuring benefits.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Financing / FX impact</div>
+      <div class="signal-section-text">Active FDI promotion supports JPY stability and improves the investment climate for TLD's Japanese entity, potentially lowering country risk premia and improving access to local financing. JPY-denominated investment incentives could reduce TLD's Japanese cost base if structured correctly.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">CFO APAC to instruct Japan entity finance lead to review the 2026 FDI promotion program for applicable incentives and incorporation or JV structuring options within two weeks.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://www.cao.go.jp/invest-japan/committee/program2026_summary_en.pdf" target="_blank" rel="noopener">https://www.cao.go.jp/invest-japan/committee/program2026_summary_en.pdf</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<div class="signal-card impact-critical">
+  <div class="signal-card-header" style="border-left:4px solid #dc2626;">
+    <span class="signal-badge"
+          style="background:#fef2f2;color:#991b1b;border:1px solid #fecaca;">
+      Critical
+    </span>
+    <span class="indicator-tag">📊 PMI</span>
+    <span class="country-tag">India</span>
+    <h3 class="signal-headline">ALERT — India Manufacturing PMI at 56.5, well above 52 expansion threshold</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">India's S&amp;P Global Manufacturing PMI stands at 56.5 as of 16 December 2026, comfortably above the 52 expansion threshold and signaling robust industrial momentum. FDI net inflows have also risen to 1.03% of GDP from 0.72% previously, reinforcing India's position as a leading China+1 manufacturing destination.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Supply chain impact</div>
+      <div class="signal-section-text">India's strong PMI and rising FDI inflows confirm accelerating manufacturing capacity build-out, creating potential new sourcing and customer-base opportunities for TLD outside Mainland China. TLD should evaluate whether Indian industrial customers represent a growing segment for GSE manufacturing or leasing, and whether India-based component sourcing reduces supply chain concentration risk.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Financing / FX impact</div>
+      <div class="signal-section-text">Strong Indian industrial momentum and rising FDI support INR stability and improve local customer creditworthiness, easing financing conditions for INR-denominated equipment leases. TLD's Indian entity should benefit from improved local lending appetite and lower counterparty risk.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">CFO APAC to flag India as a priority China+1 market within 48 hours and instruct regional commercial finance to quantify Indian customer pipeline and INR exposure.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://sigmanomics.com/in/sp-global-manufacturing-pmi" target="_blank" rel="noopener">S&amp;P Global Manufacturing PMI: 56.5 Points — India | Sigmanomics</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<div class="signal-card impact-watch">
+  <div class="signal-card-header" style="border-left:4px solid #0369a1;">
+    <span class="signal-badge"
+          style="background:#f0f9ff;color:#0c4a6e;border:1px solid #bae6fd;">
+      Watch
+    </span>
+    <span class="indicator-tag">🌍 FDI</span>
+    <span class="country-tag">Southeast Asia</span>
+    <h3 class="signal-headline">Cambodia approves 43 investment projects worth US$752 million in January</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">Cambodia's Council for the Development of Cambodia approved 43 investment projects worth US$752 million in January, with 35 projects located outside special economic zones and expected to generate significant employment. This signals active FDI momentum in Cambodia and broader Southeast Asian manufacturing diversification.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Supply chain impact</div>
+      <div class="signal-section-text">Cambodia's FDI surge, particularly outside special economic zones, signals expanding manufacturing capacity in Southeast Asia that could offer TLD alternative sourcing or customer-base opportunities. TLD should monitor whether Cambodian industrial growth creates demand for GSE-related manufacturing or leasing outside Mainland China.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Financing / FX impact</div>
+      <div class="signal-section-text">Rising Cambodian FDI supports KHR stability and improves the local investment climate, though Cambodia remains a frontier market with limited financing depth. No immediate direct FX impact on TLD's regional entities, but monitor for broader Southeast Asian FDI momentum.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Regional finance team to monitor Southeast Asian FDI trends over the next month and assess whether Cambodian manufacturing growth warrants a commercial pipeline review.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://www.bernama.com/en/region/news.php?id=2522565" target="_blank" rel="noopener">BERNAMA - Top News Headlines In Cambodia, Indonesia, Laos, Myanmar, Philippines, Singapore, Thailand &amp; Vietnam : Feb 11, 2026</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<details style="margin-top:12px;">
+  <summary style="font-size:12px;color:#94a3b8;cursor:pointer;padding:8px 4px;
+                  user-select:none;list-style:none;">
+    <span style="font-size:10px;background:#f1f5f9;border:1px solid #e2e8f0;
+                 border-radius:20px;padding:2px 8px;color:#64748b;font-weight:600;">
+      + 1 background item
+    </span>
+    <span style="color:#94a3b8;margin-left:8px;">— no immediate action, click to expand</span>
+  </summary>
+  <ul style="list-style:none;padding:12px 16px;margin-top:8px;
+             background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;">
+    <li style="font-size:13px;color:#64748b;padding:3px 0;"><a href="https://www.taipeitimes.com/News/biz/archives/2026/12/24/2003869995" target="_blank" rel="noopener" style="color:#2563eb;text-decoration:none;">Taiwan central bank issues Year of the Goat commemorative coins</a> <span style="color:#94a3b8;">[Taiwan]</span> <span style="color:#94a3b8;">— Taipei Times — Business</span></li>
+  </ul>
+</details>
+
+  <hr class="section-divider">
+
+  <div class="section-header"><h2>To watch this week</h2></div><div class="watch-panel"><div class="watch-panel-label">Key indicators &amp; thresholds</div><ol><li>India Manufacturing PMI — monitor for any drop below 52, which would signal a loss of expansion momentum in TLD's priority China+1 market.</li><li>Philippine corporate credit conditions — monitor Vista Land bond default resolution and any spread widening in PHP-denominated credit above 200bps.</li><li>Taiwan TWD volatility and semiconductor-sector credit spreads — monitor for any TWD move exceeding 3% vs USD or EUR in 30 days following the Nvidia downgrade.</li></ol></div>
+
+  <div class="risk-panel"><div class="risk-panel-label">Main risk</div><div class="risk-panel-text">Rising Philippine corporate credit stress could impair TLD's Philippine receivables and customer financing capacity, while Taiwan trade-rule scrutiny from Mexico introduces compliance complexity for Taiwan-origin equipment flows.</div></div>
+
+  <div class="opp-panel"><div class="opp-panel-label">Main opportunity</div><div class="opp-panel-text">Strong Indian and Taiwanese industrial momentum, combined with Japan's FDI promotion program, creates a clear window to expand TLD's China+1 sourcing and customer footprint outside Mainland China.</div></div>
+
+  <div class="sources-panel">
+    <div class="sources-panel-label">Monitored sources (scraped + Tavily)</div>
+    <ul>
+      <li>Nikkei Asia</li><li>Reuters Asia Pacific</li><li>Bloomberg Asia</li><li>Financial Times — Asia-Pacific</li><li>Channel News Asia — Business</li><li>The Business Times (Singapore)</li><li>VnExpress International</li><li>Bangkok Post — Business</li><li>The Jakarta Post — Business</li><li>Inquirer Business (Philippines)</li><li>The Economic Times — India</li><li>The Korea Herald — Business</li><li>Taipei Times — Business</li><li>South China Morning Post — Economy (HK)</li><li>Australian Financial Review — Economy</li><li>RNZ Pacific</li><li>Trading Economics — Asia</li>
+      <li>Tavily Search (country-tiered queries, primary + secondary + Oceania)</li>
+    </ul>
+  </div>
+
+</div>
+
+<div class="page-footer">
+  APAC Economic Watch (ex-Mainland China) · TLD Group / Alvest · Powered by DeepSeek + Tavily · December 24, 2026
+</div>
+
+</div>
+</body>
+</html>
