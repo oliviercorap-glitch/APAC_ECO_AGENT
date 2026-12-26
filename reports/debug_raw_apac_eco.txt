@@ -1,22 +1,82 @@
 ===SIGNAL_START===
 SIGNAL_ID: 1
 IMPACT: WATCH
-COUNTRY: Taiwan
+COUNTRY: Regional
+INDICATOR: MONETARY
+HEADLINE: PBoC flags bond-market risks as China 10-year yield breaks below 1.5%
+READING: The People's Bank of China has shifted to a cautionary tone after the 10-year government bond yield dipped below 1.5% for the first time, signalling concern over a bond-market rally driven by weak growth expectations and aggressive rate-cut pricing. The move is a verbal intervention rather than a policy change, but it marks a turning point in the easing cycle narrative for the world's second-largest economy.
+SUPPLY_CHAIN_IMPACT: No direct supply chain impact for TLD's ex-China footprint, though a stabilising or re-steepening China yield curve would influence regional input-cost and component-pricing dynamics that feed into TLD's Asian sourcing.
+FINANCE_FX_IMPACT: China yield dynamics spill over into regional rates and CNY-adjacent currency sentiment; a PBoC pushback against excessive easing could firm regional rate expectations and modestly support Asian currencies vs EUR, affecting translation of TLD's regional entity results.
+ACTION: No immediate action; add China 10-year yield and PBoC commentary to the weekly treasury dashboard and flag if the yield rebounds above 1.7% or the PBoC signals a policy shift.
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 2
+IMPACT: IMPORTANT
+COUNTRY: Regional
 INDICATOR: TRADE
-HEADLINE: Taiwan seeks 15% US tariff parity to level machine tool exporters
-READING: A Taiwanese official is touting the machine tool sector's competitive edge on the condition that Taiwan secures a 15% US tariff rate, which would put local manufacturers on equal footing with regional rivals facing the same US duty level. The 15% figure is a benchmark tariff rate under discussion, not yet secured, so the outcome remains pending. This is a trade-policy signal for Taiwan's export-oriented machinery sector rather than a confirmed tariff change.
-SUPPLY_CHAIN_IMPACT: Taiwan is a key source of machine tools and precision components that feed GSE and general industrial manufacturing supply chains; a 15% US tariff outcome would shape cost competitiveness of Taiwanese-sourced components versus Japan, South Korea, and Southeast Asian alternatives. TLD's regional sourcing outside China could see relative cost shifts if Taiwanese machinery pricing adjusts to tariff parity. No immediate change to TLD's own footprint, but monitor for component cost pass-through.
-FINANCE_FX_IMPACT: No direct FX or financing impact yet; the pending tariff decision is a medium-term risk to Taiwan's export earnings and by extension TWD stability. If the 15% rate is not secured, Taiwanese exporters face a relative disadvantage that could pressure margins and supplier pricing.
-ACTION: Add Taiwan-US tariff negotiations to the trade watchlist and request a status update from the regional trade compliance contact within two weeks; no immediate action required.
+HEADLINE: Trump to sign chip export control bill, risking fresh US-China trade showdown
+READING: The US President has confirmed he will sign chip export control legislation, threatening a renewed confrontation with Beijing just after the two sides agreed to extend their trade truce. The legislation expands restrictions on semiconductor-related exports and raises the probability of Chinese retaliatory measures on US and allied supply chains.
+SUPPLY_CHAIN_IMPACT: Escalating US-China tech controls raise the risk of tit-for-tat export restrictions that could disrupt component availability and pricing for TLD's regional manufacturing and sourcing, particularly for electronics and control systems embedded in GSE. Diversification toward Vietnam, India, and Southeast Asian suppliers becomes more urgent as a hedge.
+FINANCE_FX_IMPACT: Trade-truce fragility is a volatility risk for Asian FX and could trigger safe-haven flows into USD and JPY, pressuring TLD's Southeast Asian entity results when translated into EUR. Customer capex confidence in export-exposed markets may soften if retaliation escalates.
+ACTION: Within one week, have procurement map single-source electronic components with China-linked exposure and identify alternate suppliers in ASEAN/India; treasury to stress-test a 3% adverse Asian FX move against EUR.
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 3
+IMPACT: IMPORTANT
+COUNTRY: Regional
+INDICATOR: TRADE
+HEADLINE: China warns of global supply chain chaos over US chip export control bill
+READING: Beijing has publicly warned that implementing the US chip export control bill would cause global supply chain chaos and said Washington must bear full responsibility for the fallout. The rhetoric signals a heightened risk of retaliatory export controls or trade measures that could extend beyond semiconductors into broader industrial supply chains.
+SUPPLY_CHAIN_IMPACT: A Chinese retaliation scenario could affect cross-border flows of components, rare-earth-derived inputs, and machinery parts that TLD's regional entities source or move through Asian trade lanes. TLD should treat this as a supply-chain risk escalation and review contingency sourcing and inventory buffers for critical inputs.
+FINANCE_FX_IMPACT: Escalating trade rhetoric typically widens Asian credit spreads and increases FX volatility; TLD's regional entities should expect higher hedging costs and potential margin pressure on EUR-denominated contracts if local currencies weaken.
+ACTION: CFO APAC to convene a supply-chain and FX risk review this week; instruct regional entities to confirm inventory cover on critical components and review hedging ratios on EUR-denominated receivables.
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 4
+IMPACT: CRITICAL
+COUNTRY: Philippines
+INDICATOR: FX
+HEADLINE: ALERT — IMF cuts PH 2026 growth to 2.7% as peso hits 64/USD, reserves flagged
+READING: The IMF lowered its 2026 Philippine growth forecast to 2.7% after a weak 2.1% third-quarter expansion, while the peso closed at 64.148 to the dollar and the central bank flagged a falling dollar reserve buffer. Foreign portfolio investment outflows and reserve erosion are compounding currency pressure, and the peso's move versus USD and EUR is approaching or exceeding the 3% threshold over recent weeks.
+SUPPLY_CHAIN_IMPACT: A weaker peso improves the cost competitiveness of Philippine-based manufacturing and labour, potentially making the Philippines a more attractive sourcing or assembly location within TLD's China+1 diversification, but growth weakness of 2.7% signals softer domestic customer capex appetite.
+FINANCE_FX_IMPACT: Peso depreciation at 64/USD directly reduces the EUR-translated value of TLD Philippines entity results and raises the local cost of EUR/USD-denominated equipment and lease financing; falling reserves raise country-risk premium and could tighten local credit conditions for customer financing.
+ACTION: Within 48 hours, treasury to quantify EUR translation exposure on Philippine entity results and review local hedging; CFO APAC to assess whether customer financing terms in the Philippines need repricing or tighter credit screening.
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 5
+IMPACT: WATCH
+COUNTRY: Singapore
+INDICATOR: PMI
+HEADLINE: Singapore manufacturing PMI rises to 51.5 in November on AI-driven demand
+READING: Singapore's manufacturing PMI climbed to 51.5 in November 2026, driven by accelerating new orders and higher factory output, both boosted by AI-related demand. The reading sits in expansion territory but below the 52 threshold, indicating steady rather than strong industrial momentum.
+SUPPLY_CHAIN_IMPACT: Expansionary Singapore manufacturing supports regional industrial health and supplier/customer capex appetite, a modest positive for TLD's regional supply chain and for Singapore as a stable logistics and financing hub for APAC operations.
+FINANCE_FX_IMPACT: Firm industrial activity supports SGD stability and reduces near-term FX translation risk for TLD's Singapore entity; no direct financing cost impact.
+ACTION: Monitor monthly; flag as CRITICAL if Singapore PMI crosses above 52 or falls below 48 for the first time in three months.
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 6
+IMPACT: WATCH
+COUNTRY: Regional
+INDICATOR: TRADE
+HEADLINE: RCEP review highlights world's largest FTA as trade-facilitation anchor for APAC
+READING: The Law Council of Australia's submission on the RCEP review underscores RCEP's scale as the world's largest FTA by combined GDP, covering Australia, Brunei, Cambodia, China, Indonesia, Japan, Laos, Malaysia, Myanmar, New Zealand and others. The review process signals ongoing refinement of rules of origin, customs facilitation, and services and investment provisions across TLD's core APAC markets.
+SUPPLY_CHAIN_IMPACT: RCEP's cumulative rules of origin and tariff preferences can lower customs costs and simplify component sourcing across TLD's regional manufacturing and distribution footprint, supporting China+1 diversification into ASEAN and Australia without losing preferential access.
+FINANCE_FX_IMPACT: Trade-facilitation improvements reduce cross-border transaction costs and customs friction for TLD's regional entities; no direct FX or financing cost impact.
+ACTION: Within the quarter, have regional finance and trade compliance review RCEP rules-of-origin utilisation across TLD's APAC cross-border flows and identify any tariff or customs savings not yet captured.
 ===SIGNAL_END===
 
 ===SUMMARY_START===
-EXECUTIVE_SUMMARY: Today's single article is a trade-policy signal from Taiwan, where an official conditions the machine tool sector's competitive edge on securing a 15% US tariff rate to match regional peers. No confirmed tariff change, PMI reading, FX move, rate decision, or FDI figure was disclosed, so no threshold breach is triggered. The signal is a forward-looking watch item for Taiwan's export machinery sector and its role in regional component supply chains. For TLD APAC, the near-term financial and operational impact is minimal, with the main relevance being potential cost shifts in Taiwanese-sourced machinery and components. Priority action is to track the tariff negotiation outcome and assess any pass-through to regional sourcing costs.
-COMPETITIVENESS_OUTLOOK: Regional cost-base outlook is stable for the next 30-90 days; the only emerging variable is Taiwan's pending US tariff parity, which could modestly shift relative machinery sourcing competitiveness if resolved either way.
-FINANCING_OUTLOOK: No change to regional financing or credit conditions from today's signal; conditions remain as previously assessed for the next 90-180 days.
-WATCH_1: Taiwan-US tariff negotiation outcome — flag if a 15% rate is confirmed or if talks stall, as either shifts Taiwanese machinery export competitiveness.
-WATCH_2: TWD movement versus USD — flag any move exceeding 3% in 30 days as a CRITICAL FX breach.
-WATCH_3: Taiwan manufacturing PMI — flag if it crosses below 48 or above 52 for the first time in 3+ months.
-MAIN_RISK: A failure to secure the 15% US tariff rate could erode Taiwanese machinery exporters' competitiveness and raise component costs across TLD's regional supply chain.
-MAIN_OPPORTUNITY: Tariff parity for Taiwan could stabilize Taiwanese component pricing and improve sourcing predictability for TLD's regional manufacturing inputs.
+EXECUTIVE_SUMMARY: The APAC ex-China macro picture is mixed and risk-skewed this week. The Philippines is the clear stress point, with the IMF cutting 2026 growth to 2.7%, the peso at 64.148/USD, and the central bank flagging a falling dollar reserve buffer — a CRITICAL FX and country-risk alert for TLD Philippines. Escalating US-China chip export control tensions, with Beijing warning of global supply chain chaos, raise trade and supply-chain risk across TLD's regional footprint. Offsetting positives are modest: Singapore's manufacturing PMI at 51.5 on AI-driven demand and RCEP's ongoing trade-facilitation benefits. Net impact on TLD APAC is negative on FX translation and supply-chain risk, neutral-to-slightly-positive on industrial demand. Priority actions are Philippine FX exposure quantification within 48 hours, a supply-chain and hedging review this week, and RCEP rules-of-origin optimisation this quarter.
+COMPETITIVENESS_OUTLOOK: Over the next 30-90 days, peso weakness improves Philippine cost competitiveness for sourcing but signals softer domestic demand, while Singapore's expansionary PMI supports regional industrial health. US-China chip tensions are the main downside risk to regional supply-chain stability and component costs.
+FINANCING_OUTLOOK: Philippine reserve erosion and currency weakness raise local country-risk premium and could tighten customer financing conditions there over 90-180 days. Regional financing costs remain broadly stable elsewhere, though trade-tension escalation could widen Asian credit spreads and raise hedging costs.
+WATCH_1: Philippine peso vs USD — flag CRITICAL if it moves beyond 65/USD or a further 3% depreciation occurs within 30 days.
+WATCH_2: Singapore manufacturing PMI — flag CRITICAL if it crosses above 52 or falls below 48 for the first time in three months.
+WATCH_3: US chip export control bill signing and any Chinese retaliation — flag CRITICAL on announcement of new export restrictions affecting industrial components.
+MAIN_RISK: Escalating US-China chip export controls and potential Chinese retaliation disrupting regional component supply chains and Asian FX stability.
+MAIN_OPPORTUNITY: RCEP trade-facilitation and rules-of-origin savings plus China+1 diversification into ASEAN and the Philippines to lower customs costs and supply-chain concentration.
 ===SUMMARY_END===
