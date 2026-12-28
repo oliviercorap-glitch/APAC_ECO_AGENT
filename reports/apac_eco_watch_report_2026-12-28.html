@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>APAC Economic Watch (ex-China) — December 28, 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --ink:#0f172a;--ink-2:#334155;--ink-3:#64748b;--ink-4:#94a3b8;
+  --surface:#fff;--surface-1:#f8fafc;--border:#e2e8f0;
+  --radius:8px;--radius-lg:12px;
+}
+body{font-family:'Inter',-apple-system,sans-serif;background:#f0f2f5;
+      color:var(--ink);line-height:1.6;padding:32px 16px 64px}
+.wrapper{max-width:960px;margin:0 auto}
+
+/* MASTHEAD */
+.masthead{background:var(--ink);border-radius:var(--radius-lg) var(--radius-lg) 0 0;padding:28px 36px 24px}
+.masthead-eyebrow{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.12em;
+                   text-transform:uppercase;color:#64748b;margin-bottom:8px}
+.masthead-title{font-size:22px;font-weight:600;letter-spacing:-.02em;color:#fff;margin-bottom:4px}
+.masthead-subtitle{font-size:13px;color:#475569;margin-bottom:12px}
+.masthead-meta{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.meta-item{font-size:13px;color:#94a3b8;display:flex;align-items:center;gap:6px}
+.meta-item strong{color:#e2e8f0;font-weight:500}
+.masthead-counters{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;
+                    padding-top:16px;border-top:1px solid #1e293b}
+.counter-pill{font-size:11px;font-weight:500;padding:3px 10px;border-radius:20px;letter-spacing:.02em}
+
+/* CARD BODY */
+.card-body{background:var(--surface);border:1px solid var(--border);border-top:none;
+            border-radius:0 0 var(--radius-lg) var(--radius-lg);padding:36px}
+.section-header{display:flex;align-items:center;gap:10px;margin-bottom:20px;
+                 padding-bottom:12px;border-bottom:1px solid var(--border)}
+.section-header h2{font-size:13px;font-weight:600;text-transform:uppercase;
+                    letter-spacing:.08em;color:var(--ink-3)}
+.section-divider{margin:36px 0;border:none;border-top:1px solid var(--border)}
+
+/* EXEC SUMMARY */
+.exec-panel{background:var(--ink);border-radius:var(--radius-lg);padding:24px 28px;
+             margin-bottom:24px;color:#e2e8f0;font-size:15px;line-height:1.75}
+.exec-panel-label{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;
+                   text-transform:uppercase;color:#475569;margin-bottom:10px}
+.exec-panel p{margin:0}
+
+/* OUTLOOK PANELS */
+.outlook-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:24px}
+.outlook-card{border-radius:var(--radius);padding:16px 18px;border:1px solid}
+.outlook-card.margins{background:#f0fdf4;border-color:#bbf7d0}
+.outlook-card.demand{background:#eff6ff;border-color:#bfdbfe}
+.outlook-label{font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;
+                margin-bottom:8px}
+.outlook-card.margins .outlook-label{color:#166534}
+.outlook-card.demand .outlook-label{color:#1e40af}
+.outlook-text{font-size:13px;line-height:1.6}
+.outlook-card.margins .outlook-text{color:#14532d}
+.outlook-card.demand .outlook-text{color:#1e3a8a}
+.outlook-text p{margin:0}
+
+/* SIGNAL CARDS */
+.signal-card{border:1px solid var(--border);border-radius:var(--radius-lg);
+              margin-bottom:16px;overflow:hidden;transition:box-shadow .15s}
+.signal-card:hover{box-shadow:0 4px 12px rgba(0,0,0,.06)}
+.signal-card-header{padding:14px 20px;background:var(--surface-1);
+                     display:flex;align-items:flex-start;gap:10px;flex-wrap:wrap}
+.signal-badge{font-size:11px;font-weight:600;padding:3px 9px;border-radius:20px;
+               white-space:nowrap;letter-spacing:.03em;margin-top:2px;flex-shrink:0}
+.indicator-tag{font-size:11px;font-weight:500;color:var(--ink-3);
+                background:#f1f5f9;padding:3px 8px;border-radius:6px;
+                white-space:nowrap;margin-top:2px;flex-shrink:0}
+.country-tag{font-size:11px;font-weight:600;color:#1e40af;
+             background:#eff6ff;padding:3px 8px;border-radius:6px;
+             white-space:nowrap;margin-top:2px;flex-shrink:0}
+.signal-headline{font-size:15px;font-weight:600;color:var(--ink);line-height:1.4;flex:1}
+.signal-headline p{margin:0}
+.signal-body{padding:20px;display:grid;gap:14px}
+.signal-section-label{font-size:10px;font-weight:600;text-transform:uppercase;
+                        letter-spacing:.1em;color:var(--ink-4);margin-bottom:4px}
+.signal-section-text{font-size:14px;color:var(--ink-2);line-height:1.65}
+.signal-section-text p{margin:0}
+.signal-action .signal-section-text{color:var(--ink);font-weight:500}
+.signal-source{padding-top:10px;border-top:1px dashed var(--border);font-size:12px;
+                color:var(--ink-4);display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+.source-label{font-weight:600;text-transform:uppercase;letter-spacing:.06em;
+               font-size:10px;color:var(--ink-4);margin-right:4px}
+.signal-source a{color:#2563eb;text-decoration:none;font-weight:500}
+.signal-source a:hover{text-decoration:underline}
+.source-name{color:var(--ink-4)}
+
+/* WATCH / RISK / OPP */
+.watch-panel{background:#fffbeb;border:1px solid #fde68a;border-radius:var(--radius-lg);
+              padding:18px 22px;margin-bottom:12px}
+.watch-panel-label{font-size:11px;font-weight:600;text-transform:uppercase;
+                    letter-spacing:.08em;color:#92400e;margin-bottom:10px}
+.watch-panel ol{padding-left:20px;display:grid;gap:6px}
+.watch-panel li{font-size:14px;color:#78350f;line-height:1.5}
+.watch-panel li p{margin:0}
+.risk-panel{background:#fef2f2;border:1px solid #fecaca;border-radius:var(--radius-lg);
+             padding:16px 22px;margin-bottom:12px}
+.risk-panel-label{font-size:11px;font-weight:600;text-transform:uppercase;
+                   letter-spacing:.08em;color:#991b1b;margin-bottom:6px}
+.risk-panel-text{font-size:14px;color:#7f1d1d;font-weight:500;line-height:1.6}
+.risk-panel-text p{margin:0}
+.opp-panel{background:#f0fdf4;border:1px solid #bbf7d0;border-radius:var(--radius-lg);
+            padding:16px 22px}
+.opp-panel-label{font-size:11px;font-weight:600;text-transform:uppercase;
+                  letter-spacing:.08em;color:#166534;margin-bottom:6px}
+.opp-panel-text{font-size:14px;color:#14532d;font-weight:500;line-height:1.6}
+.opp-panel-text p{margin:0}
+
+/* SOURCES */
+.sources-panel{background:var(--surface-1);border:1px solid var(--border);
+                border-radius:var(--radius);padding:14px 18px;margin-top:32px}
+.sources-panel-label{font-size:10px;font-weight:600;text-transform:uppercase;
+                       letter-spacing:.1em;color:var(--ink-4);margin-bottom:8px}
+.sources-panel ul{list-style:none;display:flex;flex-wrap:wrap;gap:4px 0;
+                   column-gap:24px;columns:2}
+.sources-panel li{font-size:12px;color:var(--ink-3);break-inside:avoid}
+.sources-panel li::before{content:"·";margin-right:6px;color:var(--ink-4)}
+
+/* FOOTER */
+.page-footer{text-align:center;font-size:11px;color:var(--ink-4);margin-top:24px;
+              font-family:'IBM Plex Mono',monospace;letter-spacing:.04em}
+
+@media(max-width:640px){
+  body{padding:12px 8px 48px}
+  .masthead,.card-body{padding:20px 16px}
+  .outlook-grid{grid-template-columns:1fr}
+  .sources-panel ul{columns:1}
+}
+</style>
+</head>
+<body>
+<div class="wrapper">
+
+<div class="masthead">
+  <div class="masthead-eyebrow">TLD Group · Alvest · CFO APAC Intelligence</div>
+  <div class="masthead-title">APAC Economic Watch (ex-Mainland China)</div>
+  <div class="masthead-subtitle">Manufacturing PMI · FDI &amp; supply chain · FX &amp; financing · Trade &amp; reform · Compliance</div>
+  <div class="masthead-meta">
+    <div class="meta-item"><span>Date</span><strong>December 28, 2026</strong></div>
+    <div class="meta-item"><span>Generated</span><strong>14:54</strong></div>
+    <div class="meta-item"><span>Articles analyzed</span><strong>15</strong></div>
+    <div class="meta-item"><span>Signals</span><strong>15</strong></div>
+  </div>
+  <div class="masthead-counters"><span class="counter-pill" style="background:#fef2f2;color:#991b1b;border:1px solid #fecaca;">3 Critical</span><span class="counter-pill" style="background:#fffbeb;color:#92400e;border:1px solid #fde68a;">5 Important</span><span class="counter-pill" style="background:#f0f9ff;color:#0c4a6e;border:1px solid #bae6fd;">6 Watch</span><span class="counter-pill" style="background:#f9fafb;color:#374151;border:1px solid #e5e7eb;">1 Info</span></div>
+</div>
+
+<div class="card-body">
+
+  
+
+  <div class="exec-panel"><div class="exec-panel-label">Executive summary</div>The APAC ex-China macro picture is bifurcated, with strong manufacturing expansion in Indonesia (PMI 54.8) and Thailand (PMI 55.3) and an 18% YoY surge in India FDI equity inflows to USD 58.8 billion, offset by deteriorating regional risk from US tariff escalation, China growth spillovers, and FX volatility in JPY, THB, and PHP. South Korea's PMI at 51.2 signals a return to growth, while Hong Kong's HKMA raised its base rate 25bps to 4.5% following the Fed. Most regional central banks are easing or on hold, lowering financing costs in India, Thailand, Indonesia, and the Philippines, while the BoJ normalizes gradually. Net impact on TLD APAC is positive on the demand and financing side but carries elevated trade-policy and currency risk. Priority actions are to review Indonesia and Thailand customer financing demand, assess India expansion opportunities, and stress-test FX and tariff exposure within 48 hours to two weeks.</div>
+
+  <div class="outlook-grid">
+    <div class="outlook-card margins">
+      <div class="outlook-label">🌏 Regional competitiveness outlook (30-90 days)</div>
+      <div class="outlook-text">Regional cost-base outlook is mixed but modestly favorable, with a weak yen lowering EUR cost of Japanese sourcing and easing monetary policy reducing local financing costs, offset by a weaker won and broad-range EM currencies raising import and translation costs. Manufacturing competitiveness is shifting toward Indonesia, Thailand, and India, where expansion and FDI inflows are strongest.</div>
+    </div>
+    <div class="outlook-card demand">
+      <div class="outlook-label">🏦 Financing / credit outlook (90-180 days)</div>
+      <div class="outlook-text">Regional financing conditions are improving for the next 90-180 days, with accommodative policy in India, Thailand, Indonesia, and the Philippines and RBI debt liberalization lowering corporate borrowing costs. Hong Kong's 25bps hike and gradual BoJ normalization are the main tightening exceptions, and tariff and FX volatility remain the key risks to customer credit conditions.</div>
+    </div>
+  </div>
+
+  <div class="section-header"><h2>Signals</h2></div>
+  
+<div class="signal-card impact-important">
+  <div class="signal-card-header" style="border-left:4px solid #d97706;">
+    <span class="signal-badge"
+          style="background:#fffbeb;color:#92400e;border:1px solid #fde68a;">
+      Important
+    </span>
+    <span class="indicator-tag">🏦 MONETARY</span>
+    <span class="country-tag">India</span>
+    <h3 class="signal-headline">RBI debt-market liberalization to draw foreign capital, cut corporate borrowing costs</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">The RBI has removed aggregate investment caps, issue-wise limits, and minimum residual-maturity requirements on debt, a structural easing of foreign access to Indian fixed income. Analysts expect this to pull in foreign money and compress corporate borrowing costs, lowering the cost of rupee financing across the economy.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Supply chain impact</div>
+      <div class="signal-section-text">No direct supply chain impact, though cheaper domestic financing supports Indian supplier and customer capex appetite, a positive for TLD's India commercial pipeline.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Financing / FX impact</div>
+      <div class="signal-section-text">Lower rupee borrowing costs reduce financing expense for TLD's India entity and for Indian customers financing GSE leases or purchases; improved foreign inflows also support INR stability against EUR/USD, reducing translation volatility on India results.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Have the India finance team quantify the potential reduction in local borrowing costs and assess whether to refinance or term out any INR facilities within the next 30 days.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://www.businesstimes.com.sg/international/india-central-banks-debt-measures-will-draw-foreign-money-lower-firms-borrowing-costs-analysts" target="_blank" rel="noopener">India central bank’s debt measures will draw foreign money, lower firms’ borrowing costs: analysts</a><span class="source-name"> — The Business Times (Singapore)</span></div>
+  </div>
+</div>
+<div class="signal-card impact-watch">
+  <div class="signal-card-header" style="border-left:4px solid #0369a1;">
+    <span class="signal-badge"
+          style="background:#f0f9ff;color:#0c4a6e;border:1px solid #bae6fd;">
+      Watch
+    </span>
+    <span class="indicator-tag">🔧 REFORM</span>
+    <span class="country-tag">Japan</span>
+    <h3 class="signal-headline">Japan FDI promotion program targets inbound investment to lift domestic growth</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">JETRO's 2026 program promotes foreign direct investment into Japan under the Growth Strategy and regional revitalization framework, explicitly aiming to bolster domestic investment it deems insufficient. The policy stance is welcoming to foreign-invested manufacturers and service providers.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Supply chain impact</div>
+      <div class="signal-section-text">A more open Japan investment regime could support TLD's Japanese sourcing, service, or JV footprint expansion, though no specific incentive or rule change is quantified here.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Financing / FX impact</div>
+      <div class="signal-section-text">No immediate FX or financing impact; the program is a medium-term signal of a stable, business-friendly investment environment for TLD's Japan entity.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Monitor JETRO program details for any sector-specific incentives or tax measures relevant to equipment leasing or manufacturing within the next quarter.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://www.jetro.go.jp/en/invest/investment_environment/ijre/report2026/ch3/sec2.html" target="_blank" rel="noopener">Section2. Program for Promotion of Foreign Direct Investment in Japan 2026 | Chapter3. Relevant Policies of the Japanese Government - JETRO Invest Jap</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<div class="signal-card impact-watch">
+  <div class="signal-card-header" style="border-left:4px solid #0369a1;">
+    <span class="signal-badge"
+          style="background:#f0f9ff;color:#0c4a6e;border:1px solid #bae6fd;">
+      Watch
+    </span>
+    <span class="indicator-tag">📊 PMI</span>
+    <span class="country-tag">South Korea</span>
+    <h3 class="signal-headline">South Korea PMI at 51.2 signals return to factory growth</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">South Korea's manufacturing PMI jumped to 51.2, back in expansion territory, with orders and exports picking up. A weaker won is keeping input cost pressures elevated even as demand recovers.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Supply chain impact</div>
+      <div class="signal-section-text">Korean factory expansion supports regional industrial demand and supplier activity, a modest positive for TLD's Korean customer and supplier base.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Financing / FX impact</div>
+      <div class="signal-section-text">The weaker won raises import costs for TLD's Korea entity and inflates local cost base in EUR terms, while export competitiveness improves for Korean counterparties.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Track the Korean PMI for a second consecutive reading above 52, which would confirm a sustained expansion trend; no immediate action required.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://finimize.com/content/south-koreas-factories-start-2026-back-in-growth-mode" target="_blank" rel="noopener">South Korea’s Factories Start 2026 Back In Growth Mode - Finimize</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<div class="signal-card impact-critical">
+  <div class="signal-card-header" style="border-left:4px solid #dc2626;">
+    <span class="signal-badge"
+          style="background:#fef2f2;color:#991b1b;border:1px solid #fecaca;">
+      Critical
+    </span>
+    <span class="indicator-tag">🌍 FDI</span>
+    <span class="country-tag">India</span>
+    <h3 class="signal-headline">ALERT — India FDI equity inflows up 18% YoY, breaching 15% threshold</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">DPIIT equity data shows USD 58.8 billion for FY 2025-26, up 18% from USD 50.0 billion, with April-June 2026 equity inflow of USD 19.8 billion, 6% higher year on year. The surge confirms India as a primary China+1 beneficiary.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Supply chain impact</div>
+      <div class="signal-section-text">Strong FDI inflows into Indian manufacturing reinforce supply chain diversification momentum, creating potential new sourcing and customer opportunities for TLD in India and added regional supply chain complexity.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Financing / FX impact</div>
+      <div class="signal-section-text">Sustained FDI inflows support INR stability and lower country risk premium, favorable for TLD's India entity financing and intercompany funding decisions.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">CFO APAC to review India expansion and customer-financing opportunities within 48 hours given the threshold breach, and assess INR exposure and hedging needs.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://www.setindiabiz.com/blog/fdi-in-india-2026-trends-routes-compliance" target="_blank" rel="noopener">FDI in India 2026: Inflows, Routes and Rules | Setindiabiz</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<div class="signal-card impact-critical">
+  <div class="signal-card-header" style="border-left:4px solid #dc2626;">
+    <span class="signal-badge"
+          style="background:#fef2f2;color:#991b1b;border:1px solid #fecaca;">
+      Critical
+    </span>
+    <span class="indicator-tag">📊 PMI</span>
+    <span class="country-tag">Indonesia</span>
+    <h3 class="signal-headline">ALERT — Indonesia PMI surges to 54.8, highest in over five years</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">Indonesia's manufacturing PMI rose to 54.8 in November 2026, the highest since November 2021, driven by record-breaking export order growth and outperforming major trading partners. The reading is well above the 52 expansion threshold.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Supply chain impact</div>
+      <div class="signal-section-text">Strong Indonesian manufacturing expansion signals rising industrial capex appetite and supplier activity, a positive for TLD's Indonesia commercial footprint and regional sourcing options.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Financing / FX impact</div>
+      <div class="signal-section-text">Robust export-led growth supports IDR stability and improves customer credit conditions for GSE lease and purchase financing in Indonesia.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Regional finance team to assess Indonesian customer financing demand and IDR exposure within 48 hours given the PMI threshold breach.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://rri.co.id/en/business/2947138/indonesias-manufacturing-pmi-reaches-highest-level-in-over-five-years" target="_blank" rel="noopener">Indonesia's Manufacturing PMI Reaches Highest Level in Over Five Years - RRI.co.id</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<div class="signal-card impact-critical">
+  <div class="signal-card-header" style="border-left:4px solid #dc2626;">
+    <span class="signal-badge"
+          style="background:#fef2f2;color:#991b1b;border:1px solid #fecaca;">
+      Critical
+    </span>
+    <span class="indicator-tag">📊 PMI</span>
+    <span class="country-tag">Thailand</span>
+    <h3 class="signal-headline">ALERT — Thailand PMI at 55.3, 11-month high on new orders</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">Thailand's manufacturing PMI rose to 55.3 in November 2026 from 54.8 in October, the highest since December 2025, driven by faster expansion in new orders. The reading is well above the 52 expansion threshold.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Supply chain impact</div>
+      <div class="signal-section-text">Thai manufacturing strength supports regional supplier and customer capex appetite, a positive for TLD's Thailand entity and cross-border equipment flows.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Financing / FX impact</div>
+      <div class="signal-section-text">Strong growth supports THB stability and improves local customer financing conditions for GSE leases and purchases.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Regional finance team to review Thai customer financing pipeline and THB exposure within 48 hours given the PMI threshold breach.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://rri.co.id/en/business/2947138/indonesias-manufacturing-pmi-reaches-highest-level-in-over-five-years" target="_blank" rel="noopener">Indonesia's Manufacturing PMI Reaches Highest Level in Over Five Years - RRI.co.id</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<div class="signal-card impact-important">
+  <div class="signal-card-header" style="border-left:4px solid #d97706;">
+    <span class="signal-badge"
+          style="background:#fffbeb;color:#92400e;border:1px solid #fde68a;">
+      Important
+    </span>
+    <span class="indicator-tag">🏦 MONETARY</span>
+    <span class="country-tag">Hong Kong</span>
+    <h3 class="signal-headline">HKMA raises base rate 25bps to 4.5% following Fed hike</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">The HKMA raised its base rate to 4.5%, a 25 basis point increase aligning with the US Federal Reserve decision under the currency board mechanism. The move reflects imported US monetary tightening into Hong Kong.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Supply chain impact</div>
+      <div class="signal-section-text">No direct supply chain impact.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Financing / FX impact</div>
+      <div class="signal-section-text">Higher HKD funding costs raise financing expense for TLD's Hong Kong entity and for HKD-denominated customer leases; the currency board keeps HKD pegged to USD, so EUR/HKD exposure tracks EUR/USD.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Hong Kong finance team to review HKD facility costs and hedging within the week; the 25bps move is below the 50bps threshold but signals a tightening bias.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://worldattention.com/stories/hong-kong-monetary-authority-december-2026-interest-rate-adjustment-d1368e8454?update=eyJ2IjoxLCJuZXdzX2lkIjoiZGY5MWZlMjQtZjVjNi00NWRmLWIyZjktNGYwNDg3ZmNhMTFmIn0" target="_blank" rel="noopener">Hong Kong Monetary Authority Raises Base Rate to… — WorldAttention</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<div class="signal-card impact-watch">
+  <div class="signal-card-header" style="border-left:4px solid #0369a1;">
+    <span class="signal-badge"
+          style="background:#f0f9ff;color:#0c4a6e;border:1px solid #bae6fd;">
+      Watch
+    </span>
+    <span class="indicator-tag">📊 PMI</span>
+    <span class="country-tag">Regional</span>
+    <h3 class="signal-headline">Regional PMI mixed — India, Vietnam expanding; Japan, Korea near 50</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">Regional manufacturing momentum is mixed: India and Vietnam remain in expansion, Japan and South Korea hover near the 50-line with soft export orders, and Thailand, Indonesia, and the Philippines show sub-50 readings reflecting weak domestic demand and electronics-cycle softness. Taiwan's PMI is recovering.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Supply chain impact</div>
+      <div class="signal-section-text">Divergent PMI readings imply uneven regional supplier and customer capex appetite, with expansion concentrated in India and Vietnam and softness in parts of ASEAN.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Financing / FX impact</div>
+      <div class="signal-section-text">No direct FX or financing impact; the mixed picture argues for country-specific rather than regional financing strategies.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Monitor country-level PMI readings weekly; note that this brief's sub-50 ASEAN readings conflict with the stronger November PMI data in signals 5 and 6 and should be reconciled.</div>
+    </div>
+    
+  </div>
+</div>
+<div class="signal-card impact-important">
+  <div class="signal-card-header" style="border-left:4px solid #d97706;">
+    <span class="signal-badge"
+          style="background:#fffbeb;color:#92400e;border:1px solid #fde68a;">
+      Important
+    </span>
+    <span class="indicator-tag">🔗 SUPPLY_CHAIN</span>
+    <span class="country-tag">Regional</span>
+    <h3 class="signal-headline">China+1 FDI continues into Vietnam, Thailand, Malaysia, Indonesia, India</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">China+1 diversification continues to channel FDI into Vietnam, Thailand, Malaysia, Indonesia, and India, with electronics, EV, and industrial equipment supply chains relocating. Vietnam and India are the primary beneficiaries, while Thailand attracts automotive/EV investment and Indonesia captures nickel downstreaming.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Supply chain impact</div>
+      <div class="signal-section-text">Relocating supply chains create potential new sourcing and customer-base opportunities for TLD across the region and add complexity to TLD's regional supply chain outside China.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Financing / FX impact</div>
+      <div class="signal-section-text">Sustained FDI inflows support local currency stability and improve customer credit conditions in beneficiary markets.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Regional finance team to map China+1 beneficiary markets against TLD's customer and sourcing footprint within the next two weeks.</div>
+    </div>
+    
+  </div>
+</div>
+<div class="signal-card impact-watch">
+  <div class="signal-card-header" style="border-left:4px solid #0369a1;">
+    <span class="signal-badge"
+          style="background:#f0f9ff;color:#0c4a6e;border:1px solid #bae6fd;">
+      Watch
+    </span>
+    <span class="indicator-tag">💱 FX</span>
+    <span class="country-tag">Regional</span>
+    <h3 class="signal-headline">APAC currencies broadly stable; yen historically weak vs USD and EUR</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">The yen remains historically weak versus USD and EUR, boosting Japanese export competitiveness and inbound investment but raising import costs; the won, baht, peso, and rupiah trade in broad ranges sensitive to Fed policy and China growth sentiment. The Singapore dollar and Australian dollar are relatively firm.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Supply chain impact</div>
+      <div class="signal-section-text">A weak yen lowers the EUR cost of Japanese sourcing and components, a modest positive for TLD's regional supply chain.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Financing / FX impact</div>
+      <div class="signal-section-text">Yen weakness raises import costs for TLD's Japan entity and inflates local costs in EUR terms; broad-range EM currencies (THB, PHP, IDR, KRW) create translation volatility on regional entity results reported in EUR.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Treasury to review JPY, THB, PHP, and IDR hedging within the week; no currency has breached the 3% 30-day move threshold.</div>
+    </div>
+    
+  </div>
+</div>
+<div class="signal-card impact-watch">
+  <div class="signal-card-header" style="border-left:4px solid #0369a1;">
+    <span class="signal-badge"
+          style="background:#f0f9ff;color:#0c4a6e;border:1px solid #bae6fd;">
+      Watch
+    </span>
+    <span class="indicator-tag">🏦 MONETARY</span>
+    <span class="country-tag">Regional</span>
+    <h3 class="signal-headline">Most APAC central banks easing or on hold; BoJ normalizing gradually</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">Most regional central banks are in easing or hold mode, with the RBI, Bank of Thailand, Bank Indonesia, and Bangko Sentral ng Pilipinas having cut or paused at accommodative levels. The Bank of Japan is the outlier normalizing policy gradually, while the RBA and MAS maintain cautious stances tied to inflation and currency.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Supply chain impact</div>
+      <div class="signal-section-text">No direct supply chain impact.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Financing / FX impact</div>
+      <div class="signal-section-text">Accommodative policy lowers financing costs for TLD's regional entities and customers in India, Thailand, Indonesia, and the Philippines; gradual BoJ normalization raises JPY funding costs for TLD's Japan entity.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Regional finance team to assess refinancing opportunities in easing markets and JPY funding cost exposure in Japan within the next two weeks.</div>
+    </div>
+    
+  </div>
+</div>
+<div class="signal-card impact-important">
+  <div class="signal-card-header" style="border-left:4px solid #d97706;">
+    <span class="signal-badge"
+          style="background:#fffbeb;color:#92400e;border:1px solid #fde68a;">
+      Important
+    </span>
+    <span class="indicator-tag">🌐 TRADE</span>
+    <span class="country-tag">Regional</span>
+    <h3 class="signal-headline">RCEP, CPTPP ease intra-regional trade; US tariff actions add uncertainty</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">RCEP and CPTPP continue to reduce intra-regional tariffs and harmonize rules of origin, benefiting TLD's cross-border equipment flows. However, US tariff actions, including reciprocal tariff threats and sectoral measures, introduce uncertainty for ASEAN and Indian exporters, and some countries face elevated tariff exposure.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Supply chain impact</div>
+      <div class="signal-section-text">RCEP and CPTPP reduce customs costs and rules-of-origin complexity for TLD's cross-border component and equipment flows, while US tariff escalation adds cost and uncertainty to any flows exposed to US trade.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Financing / FX impact</div>
+      <div class="signal-section-text">Tariff uncertainty is a downside risk to regional export demand and currency stability, particularly for ASEAN and Indian exporters.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Trade and finance teams to map TLD's cross-border flows against US tariff exposure and RCEP/CPTPP origin rules within the next two weeks.</div>
+    </div>
+    
+  </div>
+</div>
+<div class="signal-card impact-watch">
+  <div class="signal-card-header" style="border-left:4px solid #0369a1;">
+    <span class="signal-badge"
+          style="background:#f0f9ff;color:#0c4a6e;border:1px solid #bae6fd;">
+      Watch
+    </span>
+    <span class="indicator-tag">🔧 REFORM</span>
+    <span class="country-tag">Regional</span>
+    <h3 class="signal-headline">ASEAN liberalization gradual; India clarifies FDI rules; Singapore, HK stable</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">ASEAN markets continue gradual liberalization, including Thailand's foreign business licensing, Indonesia's downstreaming and local-content rules, and the Philippines' public services and retail opening, while India tightens or clarifies FDI rules in select sectors. Singapore and Hong Kong maintain stable, business-friendly regimes.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Supply chain impact</div>
+      <div class="signal-section-text">Gradual liberalization could open new incorporation, JV, or footprint options for TLD in ASEAN, while Indonesia's local-content rules may affect sourcing and manufacturing decisions.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Financing / FX impact</div>
+      <div class="signal-section-text">No immediate FX or financing impact; stable Singapore and Hong Kong regimes support TLD's regional treasury and entity structuring.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Legal and finance teams to monitor Thailand licensing and Indonesia local-content rule changes for impact on TLD's regional footprint within the next quarter.</div>
+    </div>
+    
+  </div>
+</div>
+<div class="signal-card impact-important">
+  <div class="signal-card-header" style="border-left:4px solid #d97706;">
+    <span class="signal-badge"
+          style="background:#fffbeb;color:#92400e;border:1px solid #fde68a;">
+      Important
+    </span>
+    <span class="indicator-tag">📌 OTHER</span>
+    <span class="country-tag">Regional</span>
+    <h3 class="signal-headline">Regional macro risks deteriorating — tariffs, China spillovers, FX volatility</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">Principal risks for the next six months include US tariff escalation and trade-policy volatility affecting ASEAN and Indian export demand, China growth spillovers into regional supply chains, currency volatility especially in JPY, THB, and PHP against USD/EUR, and elevated geopolitical risk around Taiwan and the Korean peninsula.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Supply chain impact</div>
+      <div class="signal-section-text">Tariff escalation and China growth spillovers could disrupt regional supply chains and reduce customer capex appetite across ASEAN and India.</div>
+    </div>
+    
+    <div class="signal-section">
+      <div class="signal-section-label">Financing / FX impact</div>
+      <div class="signal-section-text">Currency volatility in JPY, THB, and PHP against USD/EUR raises translation and hedging risk for TLD's regional entity results and customer financing conditions.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">CFO APAC to stress-test regional FX exposure and tariff scenarios within the next two weeks and review hedging policy for JPY, THB, and PHP.</div>
+    </div>
+    
+  </div>
+</div>
+<details style="margin-top:12px;">
+  <summary style="font-size:12px;color:#94a3b8;cursor:pointer;padding:8px 4px;
+                  user-select:none;list-style:none;">
+    <span style="font-size:10px;background:#f1f5f9;border:1px solid #e2e8f0;
+                 border-radius:20px;padding:2px 8px;color:#64748b;font-weight:600;">
+      + 1 background item
+    </span>
+    <span style="color:#94a3b8;margin-left:8px;">— no immediate action, click to expand</span>
+  </summary>
+  <ul style="list-style:none;padding:12px 16px;margin-top:8px;
+             background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;">
+    <li style="font-size:13px;color:#64748b;padding:3px 0;"><a href="https://www.bsp.gov.ph/Statistics/sdds/sdds.aspx" target="_blank" rel="noopener" style="color:#2563eb;text-decoration:none;">Philippines central bank balance sheet shows rising net foreign assets</a> <span style="color:#94a3b8;">[Philippines]</span> <span style="color:#94a3b8;">— Tavily Search</span></li>
+  </ul>
+</details>
+
+  <hr class="section-divider">
+
+  <div class="section-header"><h2>To watch this week</h2></div><div class="watch-panel"><div class="watch-panel-label">Key indicators &amp; thresholds</div><ol><li>Indonesia and Thailand PMI — monitor for a second consecutive reading above 52 to confirm sustained expansion; a drop below 50 would reverse the current positive signal.</li><li>JPY, THB, and PHP versus EUR/USD — flag any 30-day move exceeding 3% as a CRITICAL FX breach requiring immediate hedging review.</li><li>US tariff actions on ASEAN and Indian exports — monitor for any new sectoral or reciprocal tariff announcement that raises TLD's cross-border cost exposure.</li></ol></div>
+
+  <div class="risk-panel"><div class="risk-panel-label">Main risk</div><div class="risk-panel-text">US tariff escalation and trade-policy volatility combined with China growth spillovers could disrupt regional supply chains and reduce ASEAN and Indian customer capex appetite.</div></div>
+
+  <div class="opp-panel"><div class="opp-panel-label">Main opportunity</div><div class="opp-panel-text">Strong manufacturing expansion in Indonesia and Thailand plus an 18% YoY surge in India FDI create new customer financing and sourcing opportunities for TLD across the region.</div></div>
+
+  <div class="sources-panel">
+    <div class="sources-panel-label">Monitored sources (scraped + Tavily)</div>
+    <ul>
+      <li>Nikkei Asia</li><li>Reuters Asia Pacific</li><li>Bloomberg Asia</li><li>Financial Times — Asia-Pacific</li><li>Channel News Asia — Business</li><li>The Business Times (Singapore)</li><li>VnExpress International</li><li>Bangkok Post — Business</li><li>The Jakarta Post — Business</li><li>Inquirer Business (Philippines)</li><li>The Economic Times — India</li><li>The Korea Herald — Business</li><li>Taipei Times — Business</li><li>South China Morning Post — Economy (HK)</li><li>Australian Financial Review — Economy</li><li>RNZ Pacific</li><li>Trading Economics — Asia</li>
+      <li>Tavily Search (country-tiered queries, primary + secondary + Oceania)</li>
+    </ul>
+  </div>
+
+</div>
+
+<div class="page-footer">
+  APAC Economic Watch (ex-Mainland China) · TLD Group / Alvest · Powered by DeepSeek + Tavily · December 28, 2026
+</div>
+
+</div>
+</body>
+</html>
